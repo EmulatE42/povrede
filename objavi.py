@@ -26,7 +26,7 @@ from prevod import KLUBOVI, povratak, razlog
 
 WEB = os.path.join(P.BASE_DIR, "podaci_web")
 IZLAZ = os.path.join(P.BASE_DIR, "site")
-PROMENE_DANA = 7           # koliko dana unazad se prikazuju promene
+PROMENE_SATI = 48          # koliko sati promena stoji u "Šta je novo"
 PROMENE_NAJVISE = 40
 PROMENE_ODMAH = 6          # koliko se vidi odmah, ostale su pod "Još"
 
@@ -121,15 +121,21 @@ def red_promene(p):
 def napravi_stranicu(folder, uspelo):
     stanje, sada = procitaj_stanje(folder), P.sada()
     igraci = sorted(stanje["igraci"].values(), key=lambda p: (-p["cena"], p["ime"])) if stanje else []
-    od = (sada - timedelta(days=PROMENE_DANA)).isoformat()
-    promene = [p for p in procitaj_istoriju(folder) if p["pre"] and p["vreme"] >= od][::-1][:PROMENE_NAJVISE]
+    od = (sada - timedelta(hours=PROMENE_SATI)).isoformat()
+    istorija = procitaj_istoriju(folder)
+    promene = [p for p in istorija if p["pre"] and p["vreme"] >= od][::-1][:PROMENE_NAJVISE]
+    bez_promena = f" · bez promena u poslednjih {PROMENE_SATI} sati"
+    if not istorija:
+        bez_promena = ""
+    elif istorija[0]["vreme"] > od:          # praćenje traje kraće od toga
+        bez_promena = f" · bez promena od {datetime.fromisoformat(istorija[0]['vreme']):%d.%m. u %H:%M}"
 
     delovi = []
     if promene:
         prve, ostale = promene[:PROMENE_ODMAH], promene[PROMENE_ODMAH:]
         jos = (f'<details class="jos"><summary>Još {len(ostale)}</summary><ul>{"".join(map(red_promene, ostale))}</ul></details>'
                if ostale else "")
-        delovi.append(f'<section id="promene"><h2>🔔 Šta je novo</h2><ul>{"".join(map(red_promene, prve))}</ul>{jos}</section>')
+        delovi.append(f'<section id="promene"><h2>🔔 Šta je novo <span class="broj">poslednjih {PROMENE_SATI} sati</span></h2><ul>{"".join(map(red_promene, prve))}</ul>{jos}</section>')
     skracenice = sorted(set(KLUBOVI) | {p["klub"] for p in igraci if p["klub"]}, key=lambda k: P._norm(KLUBOVI.get(k, k)))
     kartice = []
     for k in skracenice if stanje else []:
@@ -147,7 +153,7 @@ def napravi_stranicu(folder, uspelo):
         upozorenje += f'<p class="upozorenje">⚠️ Spisak povređenih trenutno nije dostupan - podaci su stari {P.ZASTARELO["spisak"]:.0f} h.</p>'
     zamene = {
         "@@KOLO@@": f" za {stanje['kolo']}. kolo" if stanje else "",
-        "@@SADA@@": f"{sada:%d.%m. u %H:%M}" + ("" if promene else f" · bez promena u poslednjih {PROMENE_DANA} dana"),
+        "@@SADA@@": f"{sada:%d.%m. u %H:%M}" + ("" if promene else bez_promena),
         "@@UPOZORENJE@@": upozorenje,
         "@@DUGMAD@@": dugmad,
         "@@DELOVI@@": "\n".join(delovi),
