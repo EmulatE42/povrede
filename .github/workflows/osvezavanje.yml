@@ -32,6 +32,13 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: Poslednji dobri podaci sa sajtova (rezerva do 24 h ako neki ne odgovara)
+        uses: actions/cache@v4
+        with:
+          path: podaci
+          key: izvori-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: izvori-
+
       - name: Proveri povrede i napravi stranicu
         id: objava
         continue-on-error: true

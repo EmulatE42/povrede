@@ -47,7 +47,7 @@ def procitaj_istoriju(folder):
         return []
 
 
-def proveri(folder):
+def proveri(folder, osvezi=True):
     """Preuzme povrede i upiše promene u folder. Vraća True ako je sve uspelo."""
     try:
         token = P.ucitaj_token()
@@ -60,7 +60,7 @@ def proveri(folder):
     except requests.RequestException as e:
         print(f"❌ Fantasy API nije dostupan: {e}")
         return False
-    statusi, _, svi_rade = P.ucitaj(igraci, md["number"])
+    statusi, _, svi_rade = P.ucitaj(igraci, md["number"], osvezi=osvezi)
     if not igraci or not svi_rade:      # sa pola podataka bi izgledalo kao da su se igrači oporavili
         print("❌ Neki izvor ne radi - ostaje poslednje sačuvano stanje.")
         return False
@@ -79,6 +79,7 @@ def proveri(folder):
 # ------------------------------------------------------------------
 # Stranica
 # ------------------------------------------------------------------
+PUN_NAZIV = {"BasketNews": "BasketNews", "Sphere": "Basketball Sphere"}
 KLASA = {P.NE_IGRA: "ne", P.UPITAN: "upitan", P.IGRA: "igra"}
 E = html.escape
 
@@ -131,6 +132,9 @@ def napravi_stranicu(folder, uspelo):
     if not uspelo:
         kad = f" (upisano {datetime.fromisoformat(stanje['vreme']):%d.%m. u %H:%M})" if stanje else ""
         upozorenje = f'<p class="upozorenje">⚠️ Poslednja provera nije uspela - prikazano je poslednje sačuvano stanje{kad}.</p>'
+    for naziv, sati in P.ZASTARELO.items():
+        upozorenje += (f'<p class="upozorenje">⚠️ {PUN_NAZIV[naziv]} trenutno ne odgovara - njegovi podaci su stari '
+                       f'{"manje od 1 h" if sati < 1 else f"{sati:.0f} h"}.</p>')
     zamene = {
         "@@KOLO@@": f" za {stanje['kolo']}. kolo" if stanje else "",
         "@@SADA@@": f"{sada:%d.%m. u %H:%M}" + ("" if promene else f" · bez promena u poslednjih {PROMENE_DANA} dana"),
@@ -271,7 +275,7 @@ def main():
             folder = os.path.join(privremeni, "web")
             if os.path.isdir(WEB):
                 shutil.copytree(WEB, folder)
-        uspelo = proveri(folder)
+        uspelo = proveri(folder, osvezi=not args.proba)
         strana = napravi_stranicu(folder, uspelo)
     os.makedirs(IZLAZ, exist_ok=True)
     with open(os.path.join(IZLAZ, "index.html"), "w", encoding="utf-8") as f:

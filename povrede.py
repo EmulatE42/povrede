@@ -80,17 +80,25 @@ def sada():
 # ------------------------------------------------------------------
 # Preuzimanje i čitanje sajtova
 # ------------------------------------------------------------------
-def _preuzmi_stranu(url, pokusaja=3):
+def _preuzmi_i_procitaj(naziv, pokusaja=3):
+    """Preuzme stranu i izvuče igrače; ponovi ako sajt ne odgovori ili vrati stranu bez tabele."""
+    url, citac, minimum = IZVORI[naziv]
     for pokusaj in range(1, pokusaja + 1):
         try:
             r = requests.get(url, headers=HEADERS, timeout=30)
             r.raise_for_status()
             r.encoding = "utf-8"
-            return r.text
-        except requests.RequestException:
+            igraci = citac(r.text)
+            bez_kluba = sum(1 for p in igraci if not p["klub"])
+            if len(igraci) < minimum or bez_kluba > len(igraci) / 4:
+                m = re.search(r"(?is)<title[^>]*>(.*?)</title>", r.text)
+                raise ValueError(f"pročitano {len(igraci)} igrača, bez kluba {bez_kluba}; strana "
+                                 f"'{_tekst(m.group(1))[:60] if m else '?'}', {len(r.text) // 1024} KB")
+            return igraci
+        except (requests.RequestException, ValueError):
             if pokusaj == pokusaja:
                 raise
-            time.sleep(3)
+            time.sleep(5)
 
 
 def _tekst(deo):
@@ -141,9 +149,11 @@ IZVORI = {"BasketNews": (URL_BASKETNEWS, procitaj_basketnews, 20),
           "Sphere": (URL_SPHERE, procitaj_sphere, 10)}
 
 
+ZASTARELO = {}       # izvor -> koliko su sati stari podaci, ako je morao da uzme rezervu iz keša
+
+
 def preuzmi_izvor(naziv, osvezi=False, log=print):
     """Lista igrača sa sajta (ili iz keša). None = nema upotrebljivih podataka."""
-    url, citac, minimum = IZVORI[naziv]
     putanja = os.path.join(FOLDER, f"kes_{naziv.lower()}.json")
     kes, starost = None, None
     try:
@@ -155,13 +165,11 @@ def preuzmi_izvor(naziv, osvezi=False, log=print):
     if kes and not osvezi and starost < KES_MINUTA:
         return kes["igraci"]
     try:
-        igraci = citac(_preuzmi_stranu(url))
-        bez_kluba = sum(1 for p in igraci if not p["klub"])
-        if len(igraci) < minimum or bez_kluba > len(igraci) / 4:
-            raise ValueError(f"pročitano {len(igraci)} igrača, bez kluba {bez_kluba} - sajt je verovatno promenio izgled")
+        igraci = _preuzmi_i_procitaj(naziv)
     except (requests.RequestException, ValueError) as e:
         if kes and starost < KES_REZERVA_SATI * 60:
             log(f"⚠️  {naziv} nije dostupan ({e}) - koristim podatke stare {starost / 60:.1f} h.")
+            ZASTARELO[naziv] = starost / 60
             return kes["igraci"]
         log(f"⚠️  {naziv} nije dostupan ({e}) - nastavljam bez njega.")
         return None
@@ -258,6 +266,7 @@ def spoji(igraci, kolo, basketnews, sphere):
 
 def ucitaj(igraci, kolo, osvezi=False, log=print):
     """Vraća (statusi, neupareni, svi_izvori_rade)."""
+    ZASTARELO.clear()
     bn = preuzmi_izvor("BasketNews", osvezi, log)
     sp = preuzmi_izvor("Sphere", osvezi, log)
     statusi, neupareni = spoji(igraci, kolo, bn, sp)
