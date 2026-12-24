@@ -103,7 +103,7 @@ def red_igraca(p):
     """Jedan igrač = jedan red; klik otvara originalni tekst izvora."""
     kasni = '<span class="kasni" title="U fantasy igri se još vodi kao zdrav">zdrav u igri</span>' \
         if p["dunkest_kasni"] and p["status"] == P.NE_IGRA else ""      # upitni su skoro uvek "zdravi" u igri
-    return (f'<details class="red {KLASA[p["status"]]}" data-klub="{E(_klub(p))}" data-cena="{p["cena"]:g}" '
+    return (f'<details class="red {KLASA[p["status"]]}" data-klub="{E(_klub(p))}" '
             f'data-trazi="{E(p["ime"] + " " + _klub(p) + " " + (p["klub"] or ""))}"><summary>'
             f'<span class="ime">{_grb(p["klub"])}<span>{E(p["ime"])} <small>{E(_klub(p))}</small></span></span><span class="cena">{p["cena"]:.1f}</span>'
             f'<span class="razlog"><span class="oznaka {KLASA[p["status"]]}">{p["status"]}</span> '
@@ -158,7 +158,6 @@ def napravi_stranicu(folder, uspelo):
         "@@UPOZORENJE@@": upozorenje,
         "@@KLUBOVI@@": "".join(f"<option>{E(KLUBOVI.get(k, k))}</option>" for k in skracenice),
         "@@DUGMAD@@": dugmad,
-        "@@GRANICA@@": f"{P.VAZAN_OD_CENE:g}",
         "@@DELOVI@@": "\n".join(delovi),
         "@@URL_BN@@": P.URL_BASKETNEWS, "@@URL_BS@@": P.URL_SPHERE,
     }
@@ -197,7 +196,6 @@ small { color: var(--ink-2); font-size: 13px; font-weight: 400; }
 .izbor input[type=search], .izbor select { font: inherit; font-size: 16px; color: var(--ink); background: var(--surface);
   border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; min-width: 0; }
 .izbor input[type=search] { flex: 1 1 160px; }
-.izbor label { font-size: 14px; color: var(--ink-2); display: flex; gap: 6px; align-items: center; cursor: pointer; }
 section { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin-top: 16px; overflow: hidden; }
 h2 { margin: 0; font-size: 17px; padding: 14px 16px 10px; }
 .broj { color: var(--ink-2); font-weight: 400; }
@@ -228,7 +226,7 @@ h2 { margin: 0; font-size: 17px; padding: 14px 16px 10px; }
 .po-klubu { display: none; }
 .klubovi .po-klubu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; margin-top: 16px; }
 .klubovi .grbovi { display: grid; }
-.klubovi .po-statusu, .klubovi #klub, .klubovi #jeftini-omot { display: none; }
+.klubovi .po-statusu, .klubovi #klub { display: none; }
 .po-klubu section { margin-top: 0; }
 .po-klubu h2 { display: flex; gap: 9px; align-items: center; }
 .po-klubu h2 .grb { width: 30px; height: 30px; }
@@ -275,7 +273,6 @@ footer p { margin: 4px 0; } footer a { color: inherit; }
   <div class="izbor">
     <input id="trazi" type="search" placeholder="Traži igrača ili klub" aria-label="Traži igrača ili klub">
     <select id="klub" aria-label="Klub"><option value="">Svi klubovi</option>@@KLUBOVI@@</select>
-    <label id="jeftini-omot"><input id="jeftini" type="checkbox"> i jeftiniji od @@GRANICA@@ kr</label>
   </div>
   <div class="grbovi">@@DUGMAD@@</div>
 </header>
@@ -292,13 +289,12 @@ const el = id => document.getElementById(id);
 const cisto = s => s.normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").toLowerCase();
 function prikazi() {
   const trazi = cisto(el("trazi").value.trim()), klub = el("klub").value;
-  const svi = el("jeftini").checked || trazi || klub;      // kad nešto tražiš, vide se i jeftini
   document.querySelectorAll(".lista").forEach(lista => {
-    const kartica = "klub" in lista.dataset;               // kartica kluba uvek prikazuje sve svoje igrače
+    const kartica = "klub" in lista.dataset;
     let n = 0;
     lista.querySelectorAll(".red").forEach(r => {
       const d = r.dataset;
-      r.hidden = !((kartica || svi || +d.cena >= @@GRANICA@@) && (!klub || d.klub === klub) && cisto(d.trazi).includes(trazi));
+      r.hidden = !((!klub || d.klub === klub) && cisto(d.trazi).includes(trazi));
       if (!r.hidden) n++;
     });
     lista.querySelector(".broj").textContent = "(" + n + ")";
@@ -312,7 +308,7 @@ function grupisi(prikaz) {
   document.querySelectorAll(".prikaz button").forEach(b => b.setAttribute("aria-pressed", b.dataset.prikaz === prikaz));
   try { localStorage.setItem("povrede-prikaz", prikaz); } catch (e) {}
 }
-["trazi", "klub", "jeftini"].forEach(id => el(id).addEventListener("input", prikazi));
+["trazi", "klub"].forEach(id => el(id).addEventListener("input", prikazi));
 document.querySelectorAll(".prikaz button").forEach(b => b.addEventListener("click", () => grupisi(b.dataset.prikaz)));
 document.querySelectorAll(".grbovi button").forEach(b => b.addEventListener("click", () => {
   el("klub").value = el("klub").value === b.dataset.klub ? "" : b.dataset.klub;      // drugi klik poništava izbor
