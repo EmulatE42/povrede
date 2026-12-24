@@ -209,6 +209,8 @@ def oceni_basketnews(red, kolo):
     if st == "uncertain" and TRENEROVA_ODLUKA.search(opis) and not ZDRAVSTVENI_RAZLOG.search(opis):
         return None
     sansa = SANSA_BASKETNEWS.get(st, SANSA_NEPOUZDANO)
+    if "season" in red["kolo"].lower():
+        opis += " [van do kraja sezone]"
     m = re.search(r"Round (\d+)", red["kolo"])
     if m and kolo and int(m.group(1)) < kolo:            # sajt još nije osvežen za ovo kolo
         opis += f" [podatak za {m.group(1)}. kolo]"

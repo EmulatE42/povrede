@@ -28,7 +28,8 @@ filter `fantaking-api` -> Request Headers -> `Authorization`.
 
 ## Stranica i GitHub Actions
 
-`objavi.py` pravi `site/index.html` (promene, upitni, ne igraju). Workflow `.github/workflows/osvezavanje.yml`
+`objavi.py` pravi `site/index.html` (promene, upitni, ne igraju), a `prevod.py` engleske komentare svodi na kratak
+razlog i povratak na srpskom (`python prevod.py` ispiše sve prevode za proveru). Workflow `.github/workflows/osvezavanje.yml`
 ga pokreće, čuva novo stanje u `podaci_web/` i objavljuje stranicu na GitHub Pages.
 
 Jednom podesi u repou:
