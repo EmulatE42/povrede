@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-24T21:21:09",
+ "vreme": "2026-12-24T21:55:08",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -460,6 +460,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "3978": {
+   "ime": "E. Ndiaye",
+   "klub": "RMB",
+   "cena": 4.4,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out",
+   "dunkest_kasni": true
   },
   "3971": {
    "ime": "V. Marinkovic",
