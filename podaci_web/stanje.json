@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-24T20:50:24",
+ "vreme": "2026-12-24T21:03:20",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -8,7 +8,7 @@
    "cena": 14.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered an Achilles tendon injury in Round 3, underwent surgery | Sphere Out: Achilles Tendon injury, 7-9 months | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered an Achilles tendon injury in Round 3, underwent surgery [van do kraja sezone] | Sphere Out: Achilles Tendon injury, 7-9 months | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3793": {
@@ -260,7 +260,7 @@
    "cena": 7.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent surgery on November 25 to repair torn ACL | Sphere Out: Undisclosed injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Underwent surgery on November 25 to repair torn ACL [van do kraja sezone] | Sphere Out: Undisclosed injury | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3860": {
