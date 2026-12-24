@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-24T21:55:08",
+ "vreme": "2026-12-25T00:01:07",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -162,6 +162,15 @@
    "status": "upitan",
    "sansa": 0.5,
    "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed)",
+   "dunkest_kasni": true
+  },
+  "3841": {
+   "ime": "T. Satoransky",
+   "klub": "HTA",
+   "cena": 9.1,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Part ways with the club for family reasons",
    "dunkest_kasni": true
   },
   "11503": {
