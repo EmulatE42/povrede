@@ -1,0 +1,70 @@
+name: Osvežavanje povreda
+
+on:
+  workflow_dispatch:          # pokreće ga spoljni cron na 30 minuta, ili ručno: Actions -> Run workflow
+  push:
+    branches: [main]
+    paths-ignore: ["podaci_web/**"]
+
+permissions:
+  contents: write             # da sačuva nove podatke nazad u repo
+  pages: write
+  id-token: write
+
+concurrency:
+  group: osvezavanje
+  cancel-in-progress: false
+
+jobs:
+  objavi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Proveri povrede i napravi stranicu
+        id: objava
+        continue-on-error: true
+        env:
+          FANTASY_TOKEN: ${{ secrets.FANTASY_TOKEN }}
+        run: python objavi.py
+
+      - name: Sačuvaj nove podatke u repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add podaci_web
+          if git diff --cached --quiet; then
+            echo "Nema promena."
+          else
+            git commit -m "Povrede osvežene $(date -u '+%Y-%m-%d %H:%M') UTC"
+            git status --short          # u logu se vidi ako je još nešto izmenjeno
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Objavi na GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Prijavi neuspelu proveru
+        if: steps.objava.outcome == 'failure'
+        run: |
+          echo "::error::Provera povreda nije uspela (vidi log koraka iznad: FANTASY_TOKEN secret ili sajt koji ne radi). Stranica je objavljena iz poslednjeg sačuvanog stanja."
+          exit 1

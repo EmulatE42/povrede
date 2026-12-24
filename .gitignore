@@ -1,0 +1,14 @@
+# tajne - nikad na GitHub
+.env
+
+# lokalno okruženje
+.venv/
+.idea/
+.claude/
+__pycache__/
+
+# lokalna pokretanja povrede.py (keš, stanje, istorija); stanje za sajt je u podaci_web/ i ide na GitHub
+podaci/
+
+# generisano pri svakom pokretanju objavi.py
+site/
