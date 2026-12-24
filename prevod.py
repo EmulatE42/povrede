@@ -28,7 +28,7 @@ VRSTA = [(r"fractur|broken", "prelom"), (r"dislocat", "iščašenje"), (r"\btorn
          (r"sprain", "uganuće"), (r"contusion", "udarac"), (r"spasm", "grč"), (r"surger|operat", "operacija")]
 OSTALO = [(r"covid", "Bolest (kovid)"), (r"ill\b|illness|virus|\bflu\b", "Bolest"),
           (r"(?:injury|load) management", "Pošteda"), (r"rehab|surger", "Oporavak od operacije"),
-          (r"discomfort|soreness", "Tegobe")]
+          (r"discomfort|soreness", "Tegobe"), (r"\bfall\b", "Pad na utakmici")]
 
 BROJEVI = {r: i for i, r in enumerate("one two three four five six seven eight nine ten eleven twelve".split(), 1)}
 BROJEVI["a"] = 1
@@ -45,10 +45,10 @@ def _nadji(pravila, tekst):
 
 
 def _izvori(opis):
-    """'BasketNews Out: ... | Sphere Out: ...' -> samo tekstovi, BasketNews prvi."""
+    """'Zvanično out: ... | BasketNews Out: ...' -> samo tekstovi."""
     out = []
     for deo in (opis or "").split(" | "):
-        m = re.match(r"(?:BasketNews|Sphere) [^:]+: (.*)", deo, re.S)
+        m = re.match(r"(?:BasketNews|Zvanično) [^:]+: (.*)", deo, re.S)
         if m:
             out.append(m.group(1))
     return out

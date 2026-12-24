@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-24T21:03:20",
+ "vreme": "2026-12-24T21:21:09",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -8,7 +8,7 @@
    "cena": 14.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered an Achilles tendon injury in Round 3, underwent surgery [van do kraja sezone] | Sphere Out: Achilles Tendon injury, 7-9 months | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered an Achilles tendon injury in Round 3, underwent surgery [van do kraja sezone] | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3793": {
@@ -17,7 +17,7 @@
    "cena": 13.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (toe injury) | Sphere Out: Foot injury | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (toe injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4252": {
@@ -26,7 +26,7 @@
    "cena": 13.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April. | Sphere Out: Knee injury, Six months | Dunkest: povređen",
+   "opis": "BasketNews Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3772": {
@@ -35,7 +35,7 @@
    "cena": 12.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a rib fracture (12.24), no timetable revealed | Sphere Out: Left rib fracture",
+   "opis": "BasketNews Out: Suffered a rib fracture (12.24), no timetable revealed",
    "dunkest_kasni": true
   },
   "3787": {
@@ -44,7 +44,7 @@
    "cena": 11.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (lower back muscle spasm) | Sphere Out: Lower back muscle spasm | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (lower back muscle spasm) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3767": {
@@ -53,7 +53,7 @@
    "cena": 11.5,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (injury management) | Sphere Out: Undisclosed",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (injury management)",
    "dunkest_kasni": true
   },
   "3785": {
@@ -62,7 +62,7 @@
    "cena": 11.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22) | Sphere Out: Knee injury, 3-4 months | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11526": {
@@ -71,7 +71,7 @@
    "cena": 11.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return | Sphere Out: Knee injury | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3874": {
@@ -89,7 +89,7 @@
    "cena": 10.9,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: Suffered ankle injury in the domestic league (12.21). Returned to the game but subsequently experienced severe swelling and difficulty putting weight on his foot. DNP in Round 19 | Sphere Out: Ankle injury",
+   "opis": "BasketNews Uncertain: Suffered ankle injury in the domestic league (12.21). Returned to the game but subsequently experienced severe swelling and difficulty putting weight on his foot. DNP in Round 19",
    "dunkest_kasni": true
   },
   "4688": {
@@ -98,17 +98,8 @@
    "cena": 10.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed injury) | Sphere Out: Undisclosed injury | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed injury) | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "3910": {
-   "ime": "R. Sorkin",
-   "klub": "MTA",
-   "cena": 10.8,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "Sphere Out",
-   "dunkest_kasni": true
   },
   "3838": {
    "ime": "C. Malcolm",
@@ -116,7 +107,7 @@
    "cena": 10.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Tore right hamstring in Round 16. Set to miss 4-6 weeks (12.11) | Sphere Out: Hamstring injury, 4–6 weeks | Dunkest: povređen",
+   "opis": "BasketNews Out: Tore right hamstring in Round 16. Set to miss 4-6 weeks (12.11) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4096": {
@@ -125,7 +116,7 @@
    "cena": 10.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (minor knee injury) | Sphere Out: Knee injury | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (minor knee injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3881": {
@@ -134,7 +125,7 @@
    "cena": 10.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Doubtful: Carried off the court in Round 19 after scary fall | Sphere Out: Concussion | Dunkest: povređen",
+   "opis": "BasketNews Doubtful: Carried off the court in Round 19 after scary fall | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4882": {
@@ -143,7 +134,7 @@
    "cena": 9.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Expected to leave Maccabi | Sphere Out: Expected to depart the team",
+   "opis": "BasketNews Out: Expected to leave Maccabi",
    "dunkest_kasni": true
   },
   "7346": {
@@ -152,7 +143,7 @@
    "cena": 9.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Velimir Perasovic confirmed on 12.21 that he will miss at least one month with his hamstring injury | Sphere Out: Hamstring injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Velimir Perasovic confirmed on 12.21 that he will miss at least one month with his hamstring injury | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3864": {
@@ -161,7 +152,7 @@
    "cena": 9.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (sprained right ankle) | Sphere Out: Sprained ankle | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (sprained right ankle) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8762": {
@@ -170,7 +161,7 @@
    "cena": 9.2,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed) | Sphere Out: DNP in Rounds 17-18 (undisclosed)",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed)",
    "dunkest_kasni": true
   },
   "11503": {
@@ -179,7 +170,7 @@
    "cena": 8.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely after thumb surgery (12.03) | Sphere Out: Thumb injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely after thumb surgery (12.03) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7237": {
@@ -188,7 +179,7 @@
    "cena": 8.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Set to miss several months after undergoing foot surgery (12.03) | Sphere Out: Fracture in left foot, Several months | Dunkest: povređen",
+   "opis": "BasketNews Out: Set to miss several months after undergoing foot surgery (12.03) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8721": {
@@ -206,7 +197,7 @@
    "cena": 8.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out since Round 14 (fractured right little finger). Expected to return in late January | Sphere Out: Little finger fracture, Late January 2027 | Dunkest: povređen",
+   "opis": "BasketNews Out: Out since Round 14 (fractured right little finger). Expected to return in late January | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3875": {
@@ -215,7 +206,7 @@
    "cena": 8.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Suffered left ankle sprain in Round 16 . Will be re-evaluated in three weeks | Sphere Out: Ankle sprain, Reassessment in three weeks | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Suffered left ankle sprain in Round 16. Will be re-evaluated in three weeks | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7212": {
@@ -224,7 +215,7 @@
    "cena": 8.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (significant right-hand contusion) | Sphere Out | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (significant right-hand contusion) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11518": {
@@ -233,7 +224,7 @@
    "cena": 7.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Injured in Round 17 (calf injury). Out for a month (as of Dec. 17) | Sphere Out: Calf injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Injured in Round 17 (calf injury). Out for a month (as of Dec. 17) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11493": {
@@ -260,7 +251,7 @@
    "cena": 7.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent surgery on November 25 to repair torn ACL [van do kraja sezone] | Sphere Out: Undisclosed injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Underwent surgery on November 25 to repair torn ACL [van do kraja sezone] | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3860": {
@@ -269,7 +260,7 @@
    "cena": 7.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out for up to three months (11.06) | Sphere Out: Right thigh tendon tear, Approximately three months | Dunkest: povređen",
+   "opis": "BasketNews Out: Out for up to three months (11.06) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3856": {
@@ -278,7 +269,7 @@
    "cena": 7.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely (rehab after surgery) | Sphere Out: Rehab after surgery | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely (rehab after surgery) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11502": {
@@ -296,7 +287,7 @@
    "cena": 7.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21 | Sphere Out: Meniscus injury | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11534": {
@@ -314,7 +305,7 @@
    "cena": 6.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21 | Sphere Out: Dislocated finger | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3905": {
@@ -323,7 +314,7 @@
    "cena": 6.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Will undergo surgery and not expected to return before February (quadriceps tendon partial tear) | Sphere Out: Partial tear of the right quadriceps tendon, February | Dunkest: povređen",
+   "opis": "BasketNews Out: Will undergo surgery and not expected to return before February (quadriceps tendon partial tear) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3883": {
@@ -341,7 +332,7 @@
    "cena": 6.5,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (illness) | Sphere Out: Virus",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (illness)",
    "dunkest_kasni": true
   },
   "3803": {
@@ -350,7 +341,7 @@
    "cena": 6.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent left shoulder surgery on October 14, expected to be out until mid-February/mid-March. | Sphere Out: Shoulder injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Underwent left shoulder surgery on October 14, expected to be out until mid-February/mid-March. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3824": {
@@ -359,7 +350,7 @@
    "cena": 6.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but will start light training on 12.24 | Sphere Out: Left hand fracture | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but will start light training on 12.24 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11558": {
@@ -368,7 +359,7 @@
    "cena": 6.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a right leg soleus injury (12.13), out for three weeks | Sphere Out: Right soleus muscle injury, Expected to miss 3 weeks | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered a right leg soleus injury (12.13), out for three weeks | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7422": {
@@ -377,7 +368,7 @@
    "cena": 5.9,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 15-19 (undisclosed) | Sphere Out: Undisclosed",
+   "opis": "BasketNews Uncertain: DNP in Rounds 15-19 (undisclosed)",
    "dunkest_kasni": true
   },
   "3960": {
@@ -386,7 +377,7 @@
    "cena": 5.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision) | Sphere Out: Hamstring injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4375": {
@@ -395,7 +386,7 @@
    "cena": 5.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely with foot injury | Sphere Out: Right foot injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely with foot injury | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3818": {
@@ -404,7 +395,7 @@
    "cena": 5.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 11-19 (calf tear) | Sphere Out: Minor calf tear | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 11-19 (calf tear) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3845": {
@@ -422,7 +413,7 @@
    "cena": 5.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Expected to miss at least two months with severe left ankle sprain as of 12.20 | Sphere Out: Ankle injury, Several weeks | Dunkest: povređen",
+   "opis": "BasketNews Out: Expected to miss at least two months with severe left ankle sprain as of 12.20 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3836": {
@@ -440,7 +431,7 @@
    "cena": 5.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely, since he stepped away from team practices to improve fitness ( left knee injury ) | Sphere Out: Left quadriceps muscle issue | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely, since he stepped away from team practices to improve fitness (left knee injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3952": {
@@ -449,7 +440,7 @@
    "cena": 4.9,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely, as he continues rehab after Achilles injury. | Sphere Out: Achilles injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely, as he continues rehab after Achilles injury. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8834": {
@@ -467,7 +458,7 @@
    "cena": 4.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury) | Sphere Out: Hamstring injury | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3971": {
@@ -476,7 +467,7 @@
    "cena": 4.3,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (knee pain) | Sphere Out: Knee injury",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (knee pain)",
    "dunkest_kasni": true
   },
   "3835": {
@@ -485,7 +476,7 @@
    "cena": 4.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely with a torn ACL | Sphere Out: Torn ACL | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely with a torn ACL | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3984": {
@@ -512,7 +503,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (illness, tested positive for COVID-19) | Sphere Out: Illness | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (illness, tested positive for COVID-19) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3972": {
@@ -521,7 +512,7 @@
    "cena": 4.0,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (illness) | Sphere Out: Illness",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (illness)",
    "dunkest_kasni": true
   },
   "3998": {
@@ -530,7 +521,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months | Sphere Out: Knee injury, 2 months | Dunkest: povređen",
+   "opis": "BasketNews Out: Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4008": {
@@ -539,7 +530,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 16-19 (undisclosed injury) | Sphere Out: Neck injury | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 16-19 (undisclosed injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4019": {
@@ -548,7 +539,7 @@
    "cena": 4.0,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 13-19 (coach's decision). Currently has a groin issue | Sphere Out",
+   "opis": "BasketNews Uncertain: DNP in Rounds 13-19 (coach's decision). Currently has a groin issue",
    "dunkest_kasni": true
   },
   "4174": {
@@ -575,7 +566,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). Not included in official EuroLeague roster | Sphere Out: Torn Achilles | Dunkest: povređen",
+   "opis": "BasketNews Out: Joined team practices on November 19 after suffering a long-term injury in January 2026 (torn Achilles). Not included in official EuroLeague roster | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4242": {
@@ -584,7 +575,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09) | Sphere Out: Bone bruise, 8 weeks | Dunkest: povređen",
+   "opis": "BasketNews Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7246": {
@@ -593,7 +584,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely after undergoing ankle surgery on Nov. 10 | Sphere Out: Ankle injury | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely after undergoing ankle surgery on Nov. 10 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7250": {
@@ -620,7 +611,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2. | Sphere Out: Quadriceps injury, One month | Dunkest: povređen",
+   "opis": "BasketNews Out: Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11498": {

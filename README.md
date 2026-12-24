@@ -1,9 +1,10 @@
 # Povređeni i upitni igrači - EuroLeague Fantasy
 
-Spaja tri izvora i za svakog igrača daje status **ne igra**, **upitan** ili **igra** za sledeće kolo:
+Spaja više izvora i za svakog igrača daje status **ne igra**, **upitan** ili **igra** za sledeće kolo:
 
 - [BasketNews](https://basketnews.com/leagues/25-euroleague/injured.html) - status i komentar (glavni izvor)
-- [Basketball Sphere](https://basketballsphere.com/en/injuries/euroleague/) - vrsta povrede i očekivani povratak
+- [BasketGuru](https://basketguru.eu/injuries) - rezerva sa istim podacima, kad BasketNews ne odgovara
+- zvanični izveštaj Evrolige (`zvanicni.py`) - potvrde klubova, obično od dan-dva pre kola
 - fantasy API (Dunkest) - samo "povređen" ili "zdrav"
 
 ## Pokretanje
@@ -28,7 +29,7 @@ filter `fantaking-api` -> Request Headers -> `Authorization`.
 
 ## Stranica i GitHub Actions
 
-`objavi.py` pravi `site/index.html` (promene, upitni, ne igraju; po statusu ili po klubovima), a `prevod.py` engleske komentare svodi na kratak
+`objavi.py` pravi `site/index.html` (promene, upitni, ne igraju; po klubovima), a `prevod.py` engleske komentare svodi na kratak
 razlog i povratak na srpskom (`python prevod.py` ispiše sve prevode za proveru). Workflow `.github/workflows/osvezavanje.yml`
 ga pokreće, čuva novo stanje u `podaci_web/` i objavljuje stranicu na GitHub Pages.
 
