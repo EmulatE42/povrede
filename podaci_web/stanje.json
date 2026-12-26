@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-26T16:31:02",
+ "vreme": "2026-12-26T17:01:15",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -44,7 +44,7 @@
    "cena": 11.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (26.12) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (27.12) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3767": {
@@ -71,7 +71,7 @@
    "cena": 11.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (26.12) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (27.12) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3874": {
@@ -460,15 +460,6 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely, as he continues rehab after Achilles injury. | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "11509": {
-   "ime": "E. German",
-   "klub": "BAY",
-   "cena": 4.9,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: New signing (12.21) [podatak za 19. kolo]",
-   "dunkest_kasni": true
   },
   "8834": {
    "ime": "C. Silva",
