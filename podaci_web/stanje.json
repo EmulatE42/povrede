@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-26T15:01:08",
+ "vreme": "2026-12-26T16:31:02",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -146,15 +146,6 @@
    "opis": "BasketNews Out: Velimir Perasovic confirmed on 12.21 that he will miss at least one month with his hamstring injury | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "3888": {
-   "ime": "S. Brown",
-   "klub": "ZAL",
-   "cena": 9.3,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out",
-   "dunkest_kasni": true
-  },
   "3864": {
    "ime": "T. Luwawu-Cabarrot",
    "klub": "RMB",
@@ -289,6 +280,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely (rehab after surgery) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "4192": {
+   "ime": "M. Santos",
+   "klub": "KBA",
+   "cena": 7.2,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Round 19 (coach's decision)",
+   "dunkest_kasni": true
   },
   "11502": {
    "ime": "O. Nkamhoua",
@@ -487,15 +487,6 @@
    "sansa": 0.0,
    "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury) | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "7328": {
-   "ime": "K. Akobundu-Ehiogu",
-   "klub": "ZAL",
-   "cena": 4.5,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 15-19 (coach's decision)",
-   "dunkest_kasni": true
   },
   "3978": {
    "ime": "E. Ndiaye",
