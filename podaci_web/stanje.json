@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-26T04:01:12",
+ "vreme": "2026-12-26T05:01:12",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -451,6 +451,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely, as he continues rehab after Achilles injury. | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "11509": {
+   "ime": "E. German",
+   "klub": "BAY",
+   "cena": 4.9,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: New signing (12.21) [podatak za 19. kolo]",
+   "dunkest_kasni": true
   },
   "8834": {
    "ime": "C. Silva",
