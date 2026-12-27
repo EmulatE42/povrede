@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-27T02:30:57",
+ "vreme": "2026-12-27T03:01:09",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -89,7 +89,7 @@
    "cena": 10.9,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: Suffered ankle injury in the domestic league (12.21). Returned to the game but subsequently experienced severe swelling and difficulty putting weight on his foot. DNP in Round 19",
+   "opis": "BasketNews Uncertain: Suffered ankle injury in the domestic league (12.21). Returned to the game but subsequently experienced severe swelling and difficulty putting weight on his foot. DNP in Round 19. DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "4688": {
@@ -98,8 +98,17 @@
    "cena": 10.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed injury) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "3910": {
+   "ime": "R. Sorkin",
+   "klub": "MTA",
+   "cena": 10.8,
+   "status": "upitan",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: Did not travel with the team to Istanbul for Round 19 (coach's decision). Played in the domestic league (12.26)",
+   "dunkest_kasni": true
   },
   "3838": {
    "ime": "C. Malcolm",
@@ -160,8 +169,8 @@
    "klub": "PBB",
    "cena": 9.2,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed)",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: DNP in Rounds 17-19 (undisclosed). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3841": {
@@ -224,7 +233,7 @@
    "cena": 8.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (significant right-hand contusion) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11518": {
@@ -242,7 +251,7 @@
    "cena": 7.6,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (undisclosed)",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "11530": {
@@ -251,7 +260,7 @@
    "cena": 7.6,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 15-19 (undisclosed)",
+   "opis": "BasketNews Uncertain: DNP in Rounds 15-19 (undisclosed). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3776": {
@@ -386,7 +395,7 @@
    "cena": 5.9,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 15-19 (undisclosed)",
+   "opis": "BasketNews Uncertain: DNP in Rounds 15-19 (undisclosed). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3960": {
@@ -476,7 +485,7 @@
    "cena": 4.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3978": {
@@ -557,7 +566,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 16-19 (undisclosed injury) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 16-19 (undisclosed injury). Played in the domestic leagua (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4019": {
@@ -604,6 +613,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "7241": {
+   "ime": "G. Lavi",
+   "klub": "MTA",
+   "cena": 4.0,
+   "status": "upitan",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: Played 6 minutes in Round 19 after DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.26)",
+   "dunkest_kasni": true
   },
   "7246": {
    "ime": "S. Miljenovic",
