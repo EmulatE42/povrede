@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-26T18:01:10",
+ "vreme": "2026-12-27T02:30:57",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -53,7 +53,7 @@
    "cena": 11.5,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (injury management)",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (injury management). DNP in the domestc league (12.26)",
    "dunkest_kasni": true
   },
   "3785": {
@@ -340,8 +340,8 @@
    "klub": "BAY",
    "cena": 6.5,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (undisclosed)",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: DNP in Round 19 (undisclosed). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "11513": {
@@ -467,7 +467,7 @@
    "cena": 4.7,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (undisclosed)",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3922": {
@@ -494,7 +494,7 @@
    "cena": 4.3,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (knee pain)",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (knee pain). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3835": {
@@ -512,7 +512,7 @@
    "cena": 4.2,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (injury management)",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "11523": {
@@ -538,8 +538,8 @@
    "klub": "BAY",
    "cena": 4.0,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (illness)",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: DNP in Round 19 (illness). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3998": {
