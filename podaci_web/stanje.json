@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-27T03:01:09",
+ "vreme": "2026-12-27T11:01:11",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -271,6 +271,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Underwent surgery on November 25 to repair torn ACL [van do kraja sezone] | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "3917": {
+   "ime": "K. Baldwin",
+   "klub": "MTA",
+   "cena": 7.5,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks",
+   "dunkest_kasni": true
   },
   "3860": {
    "ime": "D. Booker",
