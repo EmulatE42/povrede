@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-28T16:31:05",
+ "vreme": "2026-12-28T17:01:18",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -8,7 +8,7 @@
    "cena": 14.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered an Achilles tendon injury in Round 3, underwent surgery [van do kraja sezone] | Dunkest: povređen",
+   "opis": "Zvanično out: Mike James suffered an Achilles injury in Round 3 that will sideline him for seven to nine months. | BasketNews Out: Suffered an Achilles tendon injury in Round 3, underwent surgery [van do kraja sezone] | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3793": {
@@ -26,7 +26,7 @@
    "cena": 13.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April. | Dunkest: povređen",
+   "opis": "Zvanično out: Jean Montero is out for six months after knee surgery, the club announced on October 30. | BasketNews Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3772": {
@@ -35,7 +35,7 @@
    "cena": 12.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a rib fracture (12.24), no timetable revealed",
+   "opis": "Zvanično out: Facundo Campazzo is sidelined with a fractured rib, Real Madrid announced on December 24. | BasketNews Out: Suffered a rib fracture (12.24), no timetable revealed",
    "dunkest_kasni": true
   },
   "7193": {
@@ -71,7 +71,7 @@
    "cena": 11.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22) | Dunkest: povređen",
+   "opis": "Zvanično out: Josh Nebo is out for three to four months with a knee injury, Barcelona announced on November 22. | BasketNews Out: Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11526": {
@@ -80,7 +80,7 @@
    "cena": 11.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Guerschon Yabusele left Round 18 with a knee injury and has been out of action since. | BasketNews Out: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3874": {
@@ -134,7 +134,7 @@
    "cena": 10.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Tore right hamstring in Round 16. Set to miss 4-6 weeks (12.11) | Dunkest: povređen",
+   "opis": "Zvanično out: Collin Malcolm is dealing with a hamstring tear and will be out for three to four weeks, Efes announced on December 11. | BasketNews Out: Tore right hamstring in Round 16. Set to miss 4-6 weeks (12.11) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4096": {
@@ -206,7 +206,7 @@
    "cena": 8.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely after thumb surgery (12.03) | Dunkest: povređen",
+   "opis": "Zvanično out: MarJon Beauchamp underwent thumb surgery ahead of Round 15 and is out indefinitely. | BasketNews Out: Out indefinitely after thumb surgery (12.03) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7237": {
@@ -224,7 +224,7 @@
    "cena": 8.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Dunkest: povređen",
+   "opis": "BasketNews Out: New signing (12.21) [podatak za 19. kolo] | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11528": {
@@ -242,7 +242,7 @@
    "cena": 8.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Marko Guduric suffered a sprained ankle in Round 16 and will be out for at least three weeks, Milan announced on December 13. | BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7212": {
@@ -269,7 +269,7 @@
    "cena": 7.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Injured in Round 17 (calf injury). Out for a month (as of Dec. 17) | Dunkest: povređen",
+   "opis": "Zvanično out: Mathis Dossou-Yovo is sidelined for a month with a calf injury, ASVEL announced on December 17. | BasketNews Out: Injured in Round 17 (calf injury). Out for a month (as of Dec. 17) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11493": {
@@ -296,7 +296,7 @@
    "cena": 7.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent surgery on November 25 to repair torn ACL [van do kraja sezone] | Dunkest: povređen",
+   "opis": "Zvanično out: Wenyen Gabriel suffered a season-ending ACL injury in Round 13. | BasketNews Out: Underwent surgery on November 25 to repair torn ACL [van do kraja sezone] | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3917": {
@@ -314,7 +314,7 @@
    "cena": 7.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out for up to three months (11.06) | Dunkest: povređen",
+   "opis": "Zvanično out: Devin Booker suffered a torn tendon in his right thigh in Round 9 and has been out ever since. | BasketNews Out: Out for up to three months (11.06) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4670": {
@@ -332,7 +332,7 @@
    "cena": 7.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely (rehab after surgery) | Dunkest: povređen",
+   "opis": "Zvanično out: Isaia Cordinier has been out since undergoing surgery in May. | BasketNews Out: Out indefinitely (rehab after surgery) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4192": {
@@ -359,7 +359,7 @@
    "cena": 7.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
+   "opis": "Zvanično out: He has been out ever since. | BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11534": {
@@ -377,7 +377,7 @@
    "cena": 6.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
+   "opis": "Zvanično out: He has been out ever since. | BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3905": {
@@ -386,7 +386,7 @@
    "cena": 6.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Will undergo surgery and not expected to return before February (quadriceps tendon partial tear) | Dunkest: povređen",
+   "opis": "Zvanično out: Iffe Lundberg will be out until the spring after undergoing knee surgery. | BasketNews Out: Will undergo surgery and not expected to return before February (quadriceps tendon partial tear) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3883": {
@@ -422,7 +422,7 @@
    "cena": 6.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but began light training on 12.24 | Dunkest: povređen",
+   "opis": "Zvanično out: The club has confirmed that Luca Vildoza (hand) and Vanja Marinkovic (knee) will miss the game | BasketNews Out: Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but began light training on 12.24 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11558": {
@@ -431,7 +431,7 @@
    "cena": 6.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a right leg soleus injury (12.13), out for three weeks | Dunkest: povređen",
+   "opis": "Zvanično out: Justin Minaya is dealing with a calf injury and will be out for three weeks, Barcelona announced on December 13. | BasketNews Out: Suffered a right leg soleus injury (12.13), out for three weeks | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7422": {
@@ -458,7 +458,7 @@
    "cena": 5.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely with foot injury | Dunkest: povređen",
+   "opis": "Zvanično out: Arnas Butkevicius is out for an extended period with a right foot injury, Zalgiris announced on December 14. | BasketNews Out: Out indefinitely with foot injury | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3818": {
@@ -575,7 +575,7 @@
    "cena": 4.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Round 19 (knee pain). DNP in the domestic league (12.26)",
+   "opis": "Zvanično out: The club has confirmed that Luca Vildoza (hand) and Vanja Marinkovic (knee) will miss the game | BasketNews Out: DNP in Round 19 (knee pain). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3835": {
@@ -638,7 +638,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months | Dunkest: povređen",
+   "opis": "Zvanično out: Dovydas Giedraitis will be out for months after undergoing knee surgery, Zalgiris announced on December 2. | BasketNews Out: Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4008": {
@@ -692,8 +692,17 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09) | Dunkest: povređen",
+   "opis": "Zvanično out: Davide Casarin has been out since Round 11. | BasketNews Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "7228": {
+   "ime": "K. Prepelic",
+   "klub": "DUB",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game.",
+   "dunkest_kasni": true
   },
   "7241": {
    "ime": "G. Lavi",
@@ -737,7 +746,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2. | Dunkest: povređen",
+   "opis": "Zvanično out: Nikola Djurisic is out for one month with a quad injury, Zvezda announced on December 2. | BasketNews Out: Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11498": {
@@ -746,7 +755,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (minor rib injury). DNP in the domestic league (12.25) | Dunkest: povređen",
+   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Uncertain: DNP in Rounds 17-19 (minor rib injury). DNP in the domestic league (12.25) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11542": {
