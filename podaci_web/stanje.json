@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-28T09:31:06",
+ "vreme": "2026-12-28T11:01:11",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -107,7 +107,7 @@
    "cena": 10.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26). He is expected to rejoin team training this week (as of 12.28) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3910": {
@@ -620,7 +620,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Doubtful: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle sprain in the first quarter and did not return | Dunkest: povređen",
+   "opis": "BasketNews Out: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4019": {
