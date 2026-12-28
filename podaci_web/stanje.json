@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-28T01:01:11",
+ "vreme": "2026-12-28T01:31:04",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -161,7 +161,7 @@
    "cena": 9.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (sprained right ankle) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (sprained right ankle). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8762": {
@@ -332,7 +332,7 @@
    "cena": 6.9,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (foot) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (foot). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8727": {
@@ -512,7 +512,7 @@
    "cena": 4.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out",
+   "opis": "BasketNews Out: Played in Round 19 and in the doemstic league (12.27)",
    "dunkest_kasni": true
   },
   "3971": {
