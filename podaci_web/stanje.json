@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-28T11:01:11",
+ "vreme": "2026-12-28T14:31:04",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -317,6 +317,15 @@
    "opis": "BasketNews Out: Out for up to three months (11.06) | Dunkest: povređen",
    "dunkest_kasni": false
   },
+  "4670": {
+   "ime": "S. Lee",
+   "klub": "ZAL",
+   "cena": 7.4,
+   "status": "upitan",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: DNP in Round 19 (coach's decision). Played in the domestic league (12.26)",
+   "dunkest_kasni": true
+  },
   "3856": {
    "ime": "I. Cordinier",
    "klub": "EFS",
@@ -515,6 +524,15 @@
    "opis": "BasketNews Expected: Played in Round 19 after DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.27)",
    "dunkest_kasni": true
   },
+  "3942": {
+   "ime": "M. Lo",
+   "klub": "ZAL",
+   "cena": 4.7,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Ruled out for Round 20 (virus). Played in the domestic league (12.26)",
+   "dunkest_kasni": true
+  },
   "8834": {
    "ime": "C. Silva",
    "klub": "PAR",
@@ -533,6 +551,15 @@
    "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
+  "7328": {
+   "ime": "K. Akobundu-Ehiogu",
+   "klub": "ZAL",
+   "cena": 4.5,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 15-19 (coach's decision). DNP in domestic action (12.26). Does not travel with the team to Belgrade",
+   "dunkest_kasni": true
+  },
   "3978": {
    "ime": "E. Ndiaye",
    "klub": "RMB",
@@ -546,9 +573,9 @@
    "ime": "V. Marinkovic",
    "klub": "PAR",
    "cena": 4.3,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (knee pain). DNP in the domestic league (12.26)",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Round 19 (knee pain). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3835": {
