@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-27T11:01:11",
+ "vreme": "2026-12-28T01:01:11",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -17,7 +17,7 @@
    "cena": 13.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (toe injury) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (toe injury). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4252": {
@@ -44,7 +44,7 @@
    "cena": 11.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (27.12) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3767": {
@@ -71,7 +71,7 @@
    "cena": 11.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (27.12) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3874": {
@@ -314,7 +314,7 @@
    "cena": 7.2,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (physical discomfort)",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (physical discomfort). Played in the domestic league (12.27)",
    "dunkest_kasni": true
   },
   "3801": {
@@ -368,7 +368,7 @@
    "cena": 6.5,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (illness)",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (illness). DNP in the domestice league (12.27)",
    "dunkest_kasni": true
   },
   "3803": {
@@ -434,6 +434,15 @@
    "opis": "BasketNews Uncertain: DNP in Rounds 11-19 (calf tear). DNP in the domestic league (12.25) | Dunkest: povređen",
    "dunkest_kasni": false
   },
+  "11538": {
+   "ime": "M. Gueye",
+   "klub": "VBC",
+   "cena": 5.7,
+   "status": "upitan",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: Played for 9 minutes in Round 19 after DNP in Rounds 16-18 (coach's decision). Played in the domestic league (12.27)",
+   "dunkest_kasni": true
+  },
   "3845": {
    "ime": "J. Lauvergne",
    "klub": "PAR",
@@ -452,15 +461,6 @@
    "opis": "BasketNews Out: Expected to miss at least two months with severe left ankle sprain as of 12.20 | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "3836": {
-   "ime": "K. Mitoglou",
-   "klub": "PAO",
-   "cena": 5.2,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: Played for almost 3 minutes in Round 19 after DNP in Rounds 16-18 (hamstring)",
-   "dunkest_kasni": true
-  },
   "4212": {
    "ime": "Y. Makoundou",
    "klub": "BAR",
@@ -478,6 +478,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely, as he continues rehab after Achilles injury. | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "7223": {
+   "ime": "C. Frisch",
+   "klub": "KBA",
+   "cena": 4.9,
+   "status": "upitan",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: Played in Round 19 after DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.27)",
+   "dunkest_kasni": true
   },
   "8834": {
    "ime": "C. Silva",
@@ -548,7 +557,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (illness, tested positive for COVID-19) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (illness, tested positive for COVID-19). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3972": {
