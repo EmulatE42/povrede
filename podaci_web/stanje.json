@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-28T09:01:09",
+ "vreme": "2026-12-28T09:31:06",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -36,6 +36,15 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "BasketNews Out: Suffered a rib fracture (12.24), no timetable revealed",
+   "dunkest_kasni": true
+  },
+  "7193": {
+   "ime": "V. Micic",
+   "klub": "HTA",
+   "cena": 12.0,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: Missed domestic league game against Galil Elyon (12.25) for personal reasons",
    "dunkest_kasni": true
   },
   "3787": {
@@ -108,6 +117,15 @@
    "status": "upitan",
    "sansa": 0.85,
    "opis": "BasketNews Expected: Did not travel with the team to Istanbul for Round 19 (coach's decision). Played in the domestic league (12.26)",
+   "dunkest_kasni": true
+  },
+  "3792": {
+   "ime": "J. Loyd",
+   "klub": "OLY",
+   "cena": 10.7,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Will miss Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Georgios Bartzokas (12.27)",
    "dunkest_kasni": true
   },
   "3838": {
@@ -322,8 +340,8 @@
    "klub": "BAR",
    "cena": 7.2,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (physical discomfort). Played in the domestic league (12.27)",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: DNP in Round 19 (physical discomfort). Played in the domestic league (12.27)",
    "dunkest_kasni": true
   },
   "3801": {
@@ -332,7 +350,7 @@
    "cena": 7.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21 | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11534": {
@@ -350,7 +368,7 @@
    "cena": 6.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21 | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3905": {
@@ -395,7 +413,7 @@
    "cena": 6.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but will start light training on 12.24 | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but began light training on 12.24 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11558": {
@@ -440,7 +458,7 @@
    "cena": 5.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 11-19 (calf tear). DNP in the domestic league (12.25) | Dunkest: povređen",
+   "opis": "BasketNews Out: DNP in Rounds 11-19 (calf tear). DNP in the domestic league (12.25). Scariolo confirmed his planned reintegration into the roster, but no specific return date | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11538": {
@@ -568,6 +586,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (illness, tested positive for COVID-19). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "3947": {
+   "ime": "B. Dunston",
+   "klub": "OLY",
+   "cena": 4.0,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: Missed domestic game (12.27)",
+   "dunkest_kasni": true
   },
   "3972": {
    "ime": "J. Hollatz",
