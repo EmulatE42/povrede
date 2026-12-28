@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-28T07:31:06",
+ "vreme": "2026-12-28T09:01:09",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -88,8 +88,8 @@
    "klub": "MTA",
    "cena": 10.9,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: Suffered ankle injury in the domestic league (12.21). Returned to the game but subsequently experienced severe swelling and difficulty putting weight on his foot. DNP in Round 19. DNP in the domestic league (12.26)",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: Suffered ankle injury in the domestic league (12.21). DNP in Round 19 and DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "4688": {
@@ -134,7 +134,7 @@
    "cena": 10.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Doubtful: Carried off the court in Round 19 after scary fall | Dunkest: povređen",
+   "opis": "BasketNews Doubtful: Carried off the court in Round 19 after scary fall. Missed domestic game vs. Maxima Roma (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4882": {
@@ -161,7 +161,7 @@
    "cena": 9.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (sprained right ankle). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "opis": "BasketNews Doubtful: DNP in Rounds 18-19 (sprained right ankle). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8762": {
@@ -224,7 +224,7 @@
    "cena": 8.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: Suffered left ankle sprain in Round 16. Will be re-evaluated in three weeks | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7212": {
@@ -235,6 +235,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Uncertain: DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "3862": {
+   "ime": "J. Rivero",
+   "klub": "VBC",
+   "cena": 7.7,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: DNP in the domestic league (12.27) due to muscular discomfort in his right leg",
+   "dunkest_kasni": true
   },
   "11518": {
    "ime": "M. Dossou-yovo",
@@ -259,8 +268,8 @@
    "klub": "PBB",
    "cena": 7.6,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 15-19 (undisclosed). DNP in the domestic league (12.26)",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: DNP in Rounds 15-19 (undisclosed). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3776": {
@@ -584,7 +593,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 16-19 (undisclosed injury). Played in the domestic leagua (12.26) | Dunkest: povređen",
+   "opis": "BasketNews Doubtful: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle sprain in the first quarter and did not return | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4019": {
