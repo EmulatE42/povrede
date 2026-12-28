@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-28T18:31:01",
+ "vreme": "2026-12-28T19:31:01",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -61,8 +61,8 @@
    "klub": "FBT",
    "cena": 11.5,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "Zvanično questionable: Fenerbahce has confirmed that Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions with injury concerns | BasketNews Uncertain: DNP in Round 19 (injury management). DNP in the domestc league (12.26)",
+   "sansa": 0.25,
+   "opis": "Zvanično questionable: Fenerbahce has confirmed that Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions with injury concerns | BasketNews Doubtful: DNP in Round 19 (injury management). DNP in the domestc league (12.26)",
    "dunkest_kasni": true
   },
   "3785": {
@@ -368,7 +368,7 @@
    "cena": 7.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nicolo Melli will miss out. | BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
+   "opis": "Zvanično out: Nicolo Melli will miss out. | BasketNews Out: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11534": {
@@ -386,7 +386,7 @@
    "cena": 6.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično questionable: Fenerbahce has confirmed that Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions with injury concerns | BasketNews Uncertain: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
+   "opis": "Zvanično questionable: Fenerbahce has confirmed that Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions with injury concerns | BasketNews Doubtful: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3905": {
@@ -601,8 +601,8 @@
    "klub": "FBT",
    "cena": 4.2,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "Zvanično questionable: Fenerbahce has confirmed that Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions with injury concerns | BasketNews Uncertain: DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
+   "sansa": 0.25,
+   "opis": "Zvanično questionable: Fenerbahce has confirmed that Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions with injury concerns | BasketNews Doubtful: DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "11523": {
