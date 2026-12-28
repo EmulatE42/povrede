@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-28T21:31:06",
+ "vreme": "2026-12-28T23:31:01",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -10,6 +10,15 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Mike James suffered an Achilles injury in Round 3 that will sideline him for seven to nine months. | BasketNews Out: Suffered an Achilles tendon injury in Round 3, underwent surgery [van do kraja sezone] | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "3887": {
+   "ime": "S. Francisco",
+   "klub": "PAO",
+   "cena": 14.0,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group.",
+   "dunkest_kasni": true
   },
   "3793": {
    "ime": "J. Nwora",
@@ -53,7 +62,7 @@
    "cena": 11.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Panathinaikos has confirmed that Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Eleftherios Mantzoukas are unavailable for the game | BasketNews Out: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3767": {
@@ -80,7 +89,7 @@
    "cena": 11.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Guerschon Yabusele left Round 18 with a knee injury and has been out of action since. | BasketNews Out: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Panathinaikos has confirmed that Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Eleftherios Mantzoukas are unavailable for the game | BasketNews Out: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3874": {
@@ -269,7 +278,7 @@
    "cena": 7.7,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in the domestic league (12.27) due to muscular discomfort in his right leg",
+   "opis": "Zvanično questionable: Jasiel Rivero will be a game-time decision. | BasketNews Uncertain: DNP in the domestic league (12.27) due to muscular discomfort in his right leg",
    "dunkest_kasni": true
   },
   "11518": {
@@ -663,9 +672,18 @@
    "ime": "P. Kalaitzakis",
    "klub": "PAO",
    "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 13-19 (coach's decision). Currently has a groin issue",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "Zvanično out: Panathinaikos has confirmed that Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Eleftherios Mantzoukas are unavailable for the game | BasketNews Uncertain: DNP in Rounds 13-19 (coach's decision). Currently has a groin issue",
+   "dunkest_kasni": true
+  },
+  "4061": {
+   "ime": "E. Mantzoukas",
+   "klub": "PAO",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "Zvanično out: Panathinaikos has confirmed that Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Eleftherios Mantzoukas are unavailable for the game",
    "dunkest_kasni": true
   },
   "4174": {
@@ -773,7 +791,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Dunkest: povređen",
+   "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both out, Valencia has confirmed | Dunkest: povređen",
    "dunkest_kasni": false
   }
  }
