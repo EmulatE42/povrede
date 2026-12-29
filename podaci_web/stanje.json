@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T17:01:11",
+ "vreme": "2026-12-29T17:31:16",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -161,8 +161,8 @@
    "cena": 9.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28)",
-   "dunkest_kasni": true
+   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28) | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "7346": {
    "ime": "Z. Perrin",
@@ -206,8 +206,8 @@
    "cena": 8.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: MarJon Beauchamp underwent thumb surgery ahead of Round 15 and is out indefinitely. | BasketNews Out: Out indefinitely after thumb surgery (12.03)",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: MarJon Beauchamp underwent thumb surgery ahead of Round 15 and is out indefinitely. | BasketNews Out: Out indefinitely after thumb surgery (12.03) | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "7237": {
    "ime": "N. Reuvers",
@@ -242,8 +242,8 @@
    "cena": 8.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Marko Guduric suffered a sprained ankle in Round 16 and will be out for at least three weeks, Milan announced on December 13. | BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27)",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Marko Guduric suffered a sprained ankle in Round 16 and will be out for at least three weeks, Milan announced on December 13. | BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "7209": {
    "ime": "L. Stevens",
@@ -665,8 +665,8 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Metecan Birsen and Wenyen Gabriel are ruled out for Besiktas’s game at Bayern on Wednesday, the club has confirmed. | BasketNews Out: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Metecan Birsen and Wenyen Gabriel are ruled out for Besiktas’s game at Bayern on Wednesday, the club has confirmed. | BasketNews Out: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "4019": {
    "ime": "P. Kalaitzakis",
@@ -755,8 +755,8 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely after undergoing ankle surgery on Nov. 10",
-   "dunkest_kasni": true
+   "opis": "BasketNews Out: Out indefinitely after undergoing ankle surgery on Nov. 10 | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "7250": {
    "ime": "I. Kouzeloglou",
@@ -800,8 +800,8 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Out: Ruled out for Round 20 after DNP in Rounds 17-19 (minor rib injury)",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Out: Ruled out for Round 20 after DNP in Rounds 17-19 (minor rib injury) | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "11542": {
    "ime": "L. Mari",
