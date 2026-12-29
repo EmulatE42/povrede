@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-28T23:31:01",
+ "vreme": "2026-12-29T01:01:16",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -17,7 +17,7 @@
    "cena": 14.0,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group.",
+   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group",
    "dunkest_kasni": true
   },
   "3793": {
@@ -62,7 +62,7 @@
    "cena": 11.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Panathinaikos has confirmed that Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Eleftherios Mantzoukas are unavailable for the game | BasketNews Out: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3767": {
@@ -71,7 +71,7 @@
    "cena": 11.5,
    "status": "upitan",
    "sansa": 0.25,
-   "opis": "Zvanično questionable: Fenerbahce has confirmed that Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions with injury concerns | BasketNews Doubtful: DNP in Round 19 (injury management). DNP in the domestc league (12.26)",
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Doubtful: DNP in Round 19 (injury management). DNP in the domestc league (12.26)",
    "dunkest_kasni": true
   },
   "3785": {
@@ -89,7 +89,7 @@
    "cena": 11.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Panathinaikos has confirmed that Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Eleftherios Mantzoukas are unavailable for the game | BasketNews Out: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3874": {
@@ -170,7 +170,7 @@
    "cena": 9.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Expected to leave Maccabi",
+   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28)",
    "dunkest_kasni": true
   },
   "7346": {
@@ -272,13 +272,31 @@
    "opis": "BasketNews Uncertain: DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
+  "7209": {
+   "ime": "L. Stevens",
+   "klub": "PAR",
+   "cena": 7.9,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "Zvanično questionable: Lamar Stevens (knee) is a game-time decision",
+   "dunkest_kasni": true
+  },
   "3862": {
    "ime": "J. Rivero",
    "klub": "VBC",
    "cena": 7.7,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "Zvanično questionable: Jasiel Rivero will be a game-time decision. | BasketNews Uncertain: DNP in the domestic league (12.27) due to muscular discomfort in his right leg",
+   "opis": "Zvanično questionable: Jasiel Rivero is a game-time decision | BasketNews Uncertain: DNP in the domestic league (12.27) due to muscular discomfort in his right leg",
+   "dunkest_kasni": true
+  },
+  "11494": {
+   "ime": "P. Baldwin Jr",
+   "klub": "CZV",
+   "cena": 7.7,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28)",
    "dunkest_kasni": true
   },
   "11518": {
@@ -323,7 +341,7 @@
    "cena": 7.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks",
+   "opis": "Zvanično out: Iffe Lundberg and Kamar Baldwin won't travel for the game and are ruled out for Maccabi's game at Hapoel on Tuesday, the club has confirmed. | BasketNews Out: Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks",
    "dunkest_kasni": true
   },
   "3860": {
@@ -377,7 +395,7 @@
    "cena": 7.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nicolo Melli will miss out. | BasketNews Out: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
+   "opis": "Zvanično out: Nicolo Melli is ruled out for Fenerbahce's game against Panathinaikos on Tuesday, the club has confirmed. | BasketNews Out: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11534": {
@@ -395,7 +413,7 @@
    "cena": 6.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično questionable: Fenerbahce has confirmed that Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions with injury concerns | BasketNews Doubtful: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Doubtful: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3905": {
@@ -404,7 +422,7 @@
    "cena": 6.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Iffe Lundberg will be out until the spring after undergoing knee surgery. | BasketNews Out: Will undergo surgery and not expected to return before February (quadriceps tendon partial tear) | Dunkest: povređen",
+   "opis": "Zvanično out: Iffe Lundberg and Kamar Baldwin won't travel for the game and are ruled out for Maccabi's game at Hapoel on Tuesday, the club has confirmed. | BasketNews Out: Will undergo surgery and not expected to return before February (quadriceps tendon partial tear) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3883": {
@@ -440,7 +458,7 @@
    "cena": 6.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: The club has confirmed that Luca Vildoza (hand) and Vanja Marinkovic (knee) will miss the game | BasketNews Out: Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but began light training on 12.24 | Dunkest: povređen",
+   "opis": "Zvanično out: Luca Vildoza (hand) and Vanja Marinkovic (knee) are ruled out for Partizan's game against Zalgiris on Tuesday, the club has confirmed. | BasketNews Out: Suffered a finger fracture in Round 15. Underwent surgery; out indefinitely, but began light training on 12.24 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11558": {
@@ -548,7 +566,7 @@
    "cena": 4.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Ruled out for Round 20 (virus). Played in the domestic league (12.26)",
+   "opis": "Zvanično out: Maodo Lo (virus) and Kaodirichi Akobundu-Ehiogu did not travel and will miss Zalgiris's game at Partizan on Tuesday | BasketNews Out: Ruled out for Round 20 (virus). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "8834": {
@@ -566,7 +584,7 @@
    "cena": 4.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.26) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.28) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7328": {
@@ -575,7 +593,7 @@
    "cena": 4.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 15-19 (coach's decision). DNP in domestic action (12.26). Does not travel with the team to Belgrade",
+   "opis": "Zvanično out: Maodo Lo (virus) and Kaodirichi Akobundu-Ehiogu did not travel and will miss Zalgiris's game at Partizan on Tuesday | BasketNews Out: DNP in Rounds 15-19 (coach's decision). DNP in domestic action (12.26). Does not travel with the team to Belgrade",
    "dunkest_kasni": true
   },
   "3978": {
@@ -593,7 +611,7 @@
    "cena": 4.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: The club has confirmed that Luca Vildoza (hand) and Vanja Marinkovic (knee) will miss the game | BasketNews Out: DNP in Round 19 (knee pain). DNP in the domestic league (12.26)",
+   "opis": "Zvanično out: Luca Vildoza (hand) and Vanja Marinkovic (knee) are ruled out for Partizan's game against Zalgiris on Tuesday, the club has confirmed. | BasketNews Out: DNP in Round 19 (knee pain). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3835": {
@@ -611,7 +629,7 @@
    "cena": 4.2,
    "status": "upitan",
    "sansa": 0.25,
-   "opis": "Zvanično questionable: Fenerbahce has confirmed that Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions with injury concerns | BasketNews Doubtful: DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Doubtful: DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "11523": {
@@ -674,16 +692,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Panathinaikos has confirmed that Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Eleftherios Mantzoukas are unavailable for the game | BasketNews Uncertain: DNP in Rounds 13-19 (coach's decision). Currently has a groin issue",
-   "dunkest_kasni": true
-  },
-  "4061": {
-   "ime": "E. Mantzoukas",
-   "klub": "PAO",
-   "cena": 4.0,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "Zvanično out: Panathinaikos has confirmed that Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Eleftherios Mantzoukas are unavailable for the game",
+   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 13-19 (coach's decision). Currently has a groin issue",
    "dunkest_kasni": true
   },
   "4174": {
@@ -791,7 +800,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both out, Valencia has confirmed | Dunkest: povređen",
+   "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both ruled out for Valencia's game at Hapoel, the club has confirmed. | Dunkest: povređen",
    "dunkest_kasni": false
   }
  }
