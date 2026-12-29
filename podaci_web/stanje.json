@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T20:31:01",
+ "vreme": "2026-12-29T21:01:07",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -119,15 +119,6 @@
    "opis": "Zvanično questionable: Bruno Fernando and Collin Malcolm are game-time decisions | BasketNews Out: Tore right hamstring in Round 16. Set to miss 4-6 weeks (12.11) | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "4096": {
-   "ime": "M. Wright",
-   "klub": "DUB",
-   "cena": 10.6,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Game-time: Traveled with the team for Round 20 after DNP in Rounds 17-19 (minor knee injury). DNP in the domestic league (12.25)",
-   "dunkest_kasni": true
-  },
   "3881": {
    "ime": "L. Bolmaro",
    "klub": "MIL",
@@ -161,7 +152,7 @@
    "cena": 9.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Doubtful: DNP in Rounds 18-19 (sprained right ankle). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "opis": "BasketNews Out: DNP in Rounds 18-19 (sprained right ankle). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8762": {
@@ -241,8 +232,8 @@
    "klub": "VBC",
    "cena": 7.7,
    "status": "upitan",
-   "sansa": 0.25,
-   "opis": "Zvanično questionable: Jasiel Rivero is a game-time decision | BasketNews Doubtful: Doubtful for Round 20, per the team's injury report due to a right leg muscle strain in the domestic league (12.27)",
+   "sansa": 0.5,
+   "opis": "Zvanično questionable: Jasiel Rivero is a game-time decision | BasketNews Ready: Included in 12-man lineup for Round 20 (right leg muscle strain suffered in the domestic league (12.27)",
    "dunkest_kasni": true
   },
   "11494": {
@@ -339,9 +330,9 @@
    "ime": "O. Sarr",
    "klub": "RMB",
    "cena": 6.9,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (foot). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Ready: Included in 12-man lineup for Round 20 after DNP in Rounds 17-19 (foot). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8727": {
@@ -375,9 +366,9 @@
    "ime": "D. Baugh",
    "klub": "KBA",
    "cena": 6.5,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (illness). DNP in the domestice league (12.27)",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 17-19 (illness). DNP in the domestice league (12.27)",
    "dunkest_kasni": true
   },
   "3803": {
@@ -443,13 +434,13 @@
    "opis": "Zvanično out: Tamir Blatt and Bruno Caboclo are ruled out for Hapoel's game against Maccabi on Tuesday, the club has confirmed. | BasketNews Out: DNP in Rounds 11-19 (calf tear). DNP in the domestic league (12.25). Scariolo confirmed his planned reintegration into the roster, but no specific return date | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "11538": {
-   "ime": "M. Gueye",
+  "7210": {
+   "ime": "O. Moore",
    "klub": "VBC",
    "cena": 5.7,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: Played for 9 minutes in Round 19 after DNP in Rounds 16-18 (coach's decision). Played in the domestic league (12.27)",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Round 19 (coach's decision). Played in the domestic league (12.27)",
    "dunkest_kasni": true
   },
   "3845": {
@@ -505,24 +496,6 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely, as he continues rehab after Achilles injury. | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "7223": {
-   "ime": "C. Frisch",
-   "klub": "KBA",
-   "cena": 4.9,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: Played in Round 19 after DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.27)",
-   "dunkest_kasni": true
-  },
-  "11509": {
-   "ime": "E. German",
-   "klub": "BAY",
-   "cena": 4.9,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: New signing (12.21). Played in the domestic league (12.26-28) [podatak za 19. kolo]",
-   "dunkest_kasni": true
   },
   "3942": {
    "ime": "M. Lo",
@@ -740,6 +713,24 @@
    "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)",
    "dunkest_kasni": true
   },
+  "8623": {
+   "ime": "K. Kondic",
+   "klub": "DUB",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Round 19 (coach's decision). Played in the domestic league (12.25)",
+   "dunkest_kasni": true
+  },
+  "8677": {
+   "ime": "P. Souza",
+   "klub": "KBA",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.27)",
+   "dunkest_kasni": true
+  },
   "8681": {
    "ime": "A. Nedeljkovic",
    "klub": "CZV",
@@ -784,6 +775,15 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both ruled out for Valencia's game at Hapoel, the club has confirmed. | BasketNews Out: DNP in Rounds 11-19 (coach's decision). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "12469": {
+   "ime": "T. Alves de Souza",
+   "klub": "KBA",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 18-19 (coach's decision). DNP in the domestic league (12.27)",
+   "dunkest_kasni": true
   },
   "12470": {
    "ime": "G. Bourneles",
