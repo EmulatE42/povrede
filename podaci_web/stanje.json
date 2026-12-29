@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T16:31:01",
+ "vreme": "2026-12-29T17:01:11",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -531,15 +531,6 @@
    "status": "upitan",
    "sansa": 0.85,
    "opis": "BasketNews Expected: Played in Round 19 after DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.27)",
-   "dunkest_kasni": true
-  },
-  "11509": {
-   "ime": "E. German",
-   "klub": "BAY",
-   "cena": 4.9,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: New signing (12.21). Played in the domestice league (12.26-28) [podatak za 19. kolo]",
    "dunkest_kasni": true
   },
   "3942": {
