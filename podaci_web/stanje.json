@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T18:31:02",
+ "vreme": "2026-12-29T19:01:12",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -627,9 +627,9 @@
    "ime": "S. Sanli",
    "klub": "FBT",
    "cena": 4.2,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Ready: Included in 12-man lineup for Round 20 after DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Out: DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "11523": {
