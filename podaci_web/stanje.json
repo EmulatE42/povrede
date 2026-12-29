@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T15:31:06",
+ "vreme": "2026-12-29T16:01:17",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -17,7 +17,7 @@
    "cena": 14.0,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group | BasketNews Game-time: Has not traveled with the team for personal reasons. His flight is booked for game day.",
+   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group | BasketNews Game-time: Arrived in Istanbul on game day, as he has not traveled with the team for personal reasons.",
    "dunkest_kasni": true
   },
   "3793": {
@@ -98,7 +98,7 @@
    "cena": 10.9,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 13-19 (coach's decision). Suspended again | Dunkest: povređen",
+   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 13-19 (suspension, coach's decision) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3930": {
@@ -134,7 +134,7 @@
    "cena": 10.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Will miss Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Georgios Bartzokas (12.27)",
+   "opis": "BasketNews Out: Didn't travel for Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Bartzokas",
    "dunkest_kasni": true
   },
   "3838": {
@@ -259,8 +259,8 @@
    "klub": "VIR",
    "cena": 8.1,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26)",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: Expected to return after DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "7209": {
@@ -587,6 +587,15 @@
    "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.28) | Dunkest: povređen",
    "dunkest_kasni": false
   },
+  "11525": {
+   "ime": "A. Karagiannidis",
+   "klub": "OLY",
+   "cena": 4.6,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)",
+   "dunkest_kasni": true
+  },
   "7328": {
    "ime": "K. Akobundu-Ehiogu",
    "klub": "ZAL",
@@ -645,9 +654,9 @@
    "ime": "K. Papanikolaou",
    "klub": "OLY",
    "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (illness, tested positive for COVID-19). DNP in the domestic league (12.27)",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 18-19 (illness, tested positive for COVID-19)",
    "dunkest_kasni": true
   },
   "3947": {
@@ -785,6 +794,15 @@
    "opis": "BasketNews Out: Out indefinitely, as he's not included in official Euroleague roster",
    "dunkest_kasni": true
   },
+  "7347": {
+   "ime": "G. Papas",
+   "klub": "OLY",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)",
+   "dunkest_kasni": true
+  },
   "8681": {
    "ime": "A. Nedeljkovic",
    "klub": "CZV",
@@ -820,6 +838,15 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both ruled out for Valencia's game at Hapoel, the club has confirmed. | BasketNews Out: DNP in Rounds 11-19 (coach's decision). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "12470": {
+   "ime": "G. Bourneles",
+   "klub": "OLY",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)",
+   "dunkest_kasni": true
   }
  }
 }
