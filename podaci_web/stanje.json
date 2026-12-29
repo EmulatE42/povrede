@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T19:01:12",
+ "vreme": "2026-12-29T19:31:06",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -46,15 +46,6 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Facundo Campazzo is sidelined with a fractured rib, Real Madrid announced on December 24. | BasketNews Out: Suffered a rib fracture (12.24), no timetable revealed | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "7193": {
-   "ime": "V. Micic",
-   "klub": "HTA",
-   "cena": 12.0,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: Expected to return after missing a domestic league game (childbirth)",
-   "dunkest_kasni": true
   },
   "3787": {
    "ime": "N. Hayes-davis",
@@ -109,24 +100,6 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 13-19 (suspension, coach's decision) | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "3930": {
-   "ime": "Y. Madar",
-   "klub": "MTA",
-   "cena": 10.9,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: Expected to play in Round 20 despite an ankle injury in the domestic league (12.21) after DNP in Round 19.",
-   "dunkest_kasni": true
-  },
-  "3910": {
-   "ime": "R. Sorkin",
-   "klub": "MTA",
-   "cena": 10.8,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: Did not travel with the team to Istanbul for Round 19 (coach's decision). Played in the domestic league (12.26)",
-   "dunkest_kasni": true
   },
   "3792": {
    "ime": "J. Loyd",
@@ -740,15 +713,6 @@
    "opis": "Zvanično out: Davide Casarin has been out since Round 11. | BasketNews Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09) | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "4551": {
-   "ime": "B. Timor",
-   "klub": "HTA",
-   "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: Expected to be registered for Round 20 after DNP in Rounds 7-19 (coach's decision)",
-   "dunkest_kasni": true
-  },
   "7228": {
    "ime": "K. Prepelic",
    "klub": "DUB",
@@ -756,15 +720,6 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Out: Ruled out for Round 20 after DNP in Rounds 17-19 (coach's decision)",
-   "dunkest_kasni": true
-  },
-  "7241": {
-   "ime": "G. Lavi",
-   "klub": "MTA",
-   "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: Played 6 minutes in Round 19 after DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "7246": {
