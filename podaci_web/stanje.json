@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T03:21:23",
+ "vreme": "2026-12-29T04:01:13",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -24,10 +24,10 @@
    "ime": "J. Nwora",
    "klub": "CZV",
    "cena": 13.8,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (toe injury). DNP in the domestic league (12.27) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (toe injury). DNP in the domestic league (12.27)",
+   "dunkest_kasni": true
   },
   "4252": {
    "ime": "J. Montero",
@@ -62,8 +62,8 @@
    "cena": 11.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (12.27) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (12.27)",
+   "dunkest_kasni": true
   },
   "3767": {
    "ime": "S. Larkin",
@@ -89,8 +89,8 @@
    "cena": 11.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27)",
+   "dunkest_kasni": true
   },
   "3874": {
    "ime": "T. Dorsey",
@@ -114,10 +114,10 @@
    "ime": "L. Walker IV",
    "klub": "BJK",
    "cena": 10.8,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26). He is expected to rejoin team training this week (as of 12.28) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26). He is expected to rejoin team training this week (as of 12.28)",
+   "dunkest_kasni": true
   },
   "3910": {
    "ime": "R. Sorkin",
@@ -150,19 +150,19 @@
    "ime": "M. Wright",
    "klub": "DUB",
    "cena": 10.6,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (minor knee injury). DNP in the domestic league (12.25) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (minor knee injury). DNP in the domestic league (12.25)",
+   "dunkest_kasni": true
   },
   "3881": {
    "ime": "L. Bolmaro",
    "klub": "MIL",
    "cena": 10.0,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Doubtful: Carried off the court in Round 19 after scary fall. Missed domestic game vs. Maxima Roma (12.27) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "status": "upitan",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: Carried off the court in Round 19 after scary fall. Missed domestic game vs. Maxima Roma (12.27)",
+   "dunkest_kasni": true
   },
   "4882": {
    "ime": "D. Theis",
@@ -215,8 +215,8 @@
    "cena": 8.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: MarJon Beauchamp underwent thumb surgery ahead of Round 15 and is out indefinitely. | BasketNews Out: Out indefinitely after thumb surgery (12.03) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "opis": "Zvanično out: MarJon Beauchamp underwent thumb surgery ahead of Round 15 and is out indefinitely. | BasketNews Out: Out indefinitely after thumb surgery (12.03)",
+   "dunkest_kasni": true
   },
   "7237": {
    "ime": "N. Reuvers",
@@ -231,10 +231,10 @@
    "ime": "J. Butler",
    "klub": "HTA",
    "cena": 8.5,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: New signing (12.21) [podatak za 19. kolo] | Dunkest: povređen",
-   "dunkest_kasni": false
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Out: New signing (12.21) [podatak za 19. kolo]",
+   "dunkest_kasni": true
   },
   "11505": {
    "ime": "J. Juzang",
@@ -260,17 +260,17 @@
    "cena": 8.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Marko Guduric suffered a sprained ankle in Round 16 and will be out for at least three weeks, Milan announced on December 13. | BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "opis": "Zvanično out: Marko Guduric suffered a sprained ankle in Round 16 and will be out for at least three weeks, Milan announced on December 13. | BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27)",
+   "dunkest_kasni": true
   },
   "7212": {
    "ime": "D. Alston Jr",
    "klub": "VIR",
    "cena": 8.1,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26)",
+   "dunkest_kasni": true
   },
   "7209": {
    "ime": "L. Stevens",
@@ -503,8 +503,8 @@
    "cena": 5.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 11-19 (calf tear). DNP in the domestic league (12.25). Scariolo confirmed his planned reintegration into the roster, but no specific return date | Dunkest: povređen",
-   "dunkest_kasni": false
+   "opis": "BasketNews Out: DNP in Rounds 11-19 (calf tear). DNP in the domestic league (12.25). Scariolo confirmed his planned reintegration into the roster, but no specific return date",
+   "dunkest_kasni": true
   },
   "11538": {
    "ime": "M. Gueye",
@@ -654,10 +654,10 @@
    "ime": "K. Papanikolaou",
    "klub": "OLY",
    "cena": 4.0,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (illness, tested positive for COVID-19). DNP in the domestic league (12.27) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (illness, tested positive for COVID-19). DNP in the domestic league (12.27)",
+   "dunkest_kasni": true
   },
   "3947": {
    "ime": "B. Dunston",
@@ -692,8 +692,8 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return | Dunkest: povređen",
-   "dunkest_kasni": false
+   "opis": "BasketNews Out: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return",
+   "dunkest_kasni": true
   },
   "4019": {
    "ime": "P. Kalaitzakis",
@@ -764,8 +764,8 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely after undergoing ankle surgery on Nov. 10 | Dunkest: povređen",
-   "dunkest_kasni": false
+   "opis": "BasketNews Out: Out indefinitely after undergoing ankle surgery on Nov. 10",
+   "dunkest_kasni": true
   },
   "7250": {
    "ime": "I. Kouzeloglou",
@@ -800,8 +800,8 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Out: DNP in Rounds 17-19 (minor rib injury). DNP in the domestic league (12.25) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Out: DNP in Rounds 17-19 (minor rib injury). DNP in the domestic league (12.25)",
+   "dunkest_kasni": true
   },
   "11542": {
    "ime": "L. Mari",
