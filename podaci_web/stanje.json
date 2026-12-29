@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T09:01:10",
+ "vreme": "2026-12-29T10:31:04",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -17,7 +17,7 @@
    "cena": 14.0,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group | BasketNews Questionable: Has not travelled with the team for personal reasons. His flight booked for game day",
+   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group | BasketNews Game-time: Has not traveled with the team for personal reasons. His flight is booked for game day.",
    "dunkest_kasni": true
   },
   "3793": {
@@ -52,8 +52,8 @@
    "klub": "HTA",
    "cena": 12.0,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: Missed domestic league game against Galil Elyon (12.25) for personal reasons",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: Expected to return after missing a domestic league game (childbirth)",
    "dunkest_kasni": true
   },
   "3787": {
@@ -70,8 +70,8 @@
    "klub": "FBT",
    "cena": 11.5,
    "status": "upitan",
-   "sansa": 0.25,
-   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Doubtful: DNP in Round 19 (injury management). DNP in the domestc league (12.26)",
+   "sansa": 0.5,
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Game-time: DNP in Round 19 (injury management). DNP in the domestc league (12.26)",
    "dunkest_kasni": true
   },
   "3785": {
@@ -106,8 +106,8 @@
    "klub": "MTA",
    "cena": 10.9,
    "status": "upitan",
-   "sansa": 0.25,
-   "opis": "BasketNews Doubtful: Suffered ankle injury in the domestic league (12.21). DNP in Round 19 and DNP in the domestic league (12.26)",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: Expected to play in Round 20 despite an ankle injury in the domestic league (12.21) after DNP in Round 19.",
    "dunkest_kasni": true
   },
   "4688": {
@@ -206,7 +206,7 @@
    "cena": 9.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Part ways with the club for family reasons",
+   "opis": "BasketNews Out: Parted ways with the club for family reasons",
    "dunkest_kasni": true
   },
   "11503": {
@@ -233,7 +233,7 @@
    "cena": 8.5,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Out: New signing (12.21) [podatak za 19. kolo]",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (new signing)",
    "dunkest_kasni": true
   },
   "11505": {
@@ -286,8 +286,8 @@
    "klub": "VBC",
    "cena": 7.7,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "Zvanično questionable: Jasiel Rivero is a game-time decision | BasketNews Uncertain: DNP in the domestic league (12.27) due to muscular discomfort in his right leg",
+   "sansa": 0.25,
+   "opis": "Zvanično questionable: Jasiel Rivero is a game-time decision | BasketNews Doubtful: Doubtful for Round 20, per the team's injury report due to a right leg muscle strain in the domestic league (12.27)",
    "dunkest_kasni": true
   },
   "11494": {
@@ -368,7 +368,7 @@
    "cena": 7.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Isaia Cordinier has been out since undergoing surgery in May. | BasketNews Expected: Expected to make comeback in Round 20, per Turkish media, after being out indefinitely (rehab after surgery)",
+   "opis": "Zvanično out: Isaia Cordinier has been out since undergoing surgery in May. | BasketNews Game-time: Expected to make comeback in Round 20, per Turkish media, after being out indefinitely (rehab after surgery)",
    "dunkest_kasni": true
   },
   "4192": {
@@ -395,7 +395,7 @@
    "cena": 7.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nicolo Melli is ruled out for Fenerbahce's game against Panathinaikos on Tuesday, the club has confirmed. | BasketNews Out: Expected to be out for 6-8 weeks after undergoing surgery because of a meniscus. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
+   "opis": "Zvanično out: Nicolo Melli is ruled out for Fenerbahce's game against Panathinaikos on Tuesday, the club has confirmed. | BasketNews Out: Ruled out for Round 20 after DNP in Rounds 13-19 due to a meniscus injury and surgery. Estimated return is Round 21 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11534": {
@@ -413,7 +413,7 @@
    "cena": 6.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Doubtful: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Game-time: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3905": {
@@ -485,7 +485,7 @@
    "cena": 5.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a hamstring injury in the domestic league and is expected to be out at least until Round 21 after DNP in Rounds 10-15 (coach's decision) | Dunkest: povređen",
+   "opis": "BasketNews Doubtful: Fully practiced ahead of Round 20, but is still expected to miss the game (hamstring injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4375": {
@@ -541,6 +541,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely, since he stepped away from team practices to improve fitness (left knee injury) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "7232": {
+   "ime": "B. Massa",
+   "klub": "ASV",
+   "cena": 5.0,
+   "status": "upitan",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: Suffered an injury in the domestic league on Monday",
+   "dunkest_kasni": true
   },
   "3952": {
    "ime": "M. Jaiteh",
@@ -628,8 +637,8 @@
    "klub": "FBT",
    "cena": 4.2,
    "status": "upitan",
-   "sansa": 0.25,
-   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Doubtful: DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
+   "sansa": 0.5,
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Game-time: DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "11523": {
@@ -692,7 +701,16 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 13-19 (coach's decision). Currently has a groin issue",
+   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: Ruled out for Round 20 (groind) after DNP in Rounds 13-19 (coach's decision)",
+   "dunkest_kasni": true
+  },
+  "4061": {
+   "ime": "E. Mantzoukas",
+   "klub": "PAO",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Ruled out for Round 20 after DNP in Rounds 9-19 (coach's decision)",
    "dunkest_kasni": true
   },
   "4174": {
@@ -730,6 +748,15 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Davide Casarin has been out since Round 11. | BasketNews Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "4551": {
+   "ime": "B. Timor",
+   "klub": "HTA",
+   "cena": 4.0,
+   "status": "upitan",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: Expected to be registered for Round 20 after DNP in Rounds 7-19 (coach's decision)",
+   "dunkest_kasni": true
   },
   "7228": {
    "ime": "K. Prepelic",
