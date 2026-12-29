@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T17:31:16",
+ "vreme": "2026-12-29T18:01:30",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -69,10 +69,10 @@
    "ime": "S. Larkin",
    "klub": "FBT",
    "cena": 11.5,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Game-time: DNP in Round 19 (injury management). DNP in the domestc league (12.26)",
-   "dunkest_kasni": true
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Game-time: DNP in Round 19 (injury management). DNP in the domestc league (12.26) | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "3785": {
    "ime": "J. Nebo",
@@ -125,8 +125,8 @@
    "cena": 10.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Bartzokas",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Bartzokas | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "3838": {
    "ime": "C. Malcolm",
@@ -341,8 +341,8 @@
    "cena": 7.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out with muscle fiber tear in left calf",
-   "dunkest_kasni": true
+   "opis": "BasketNews Out: Out with muscle fiber tear in left calf | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "11502": {
    "ime": "O. Nkamhoua",
@@ -375,10 +375,10 @@
    "ime": "B. Key",
    "klub": "FBT",
    "cena": 6.8,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Game-time: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26) | Dunkest: povređen",
-   "dunkest_kasni": false
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Game-time: Expected to be out for 6-8 weeks after undergoing surgery because of a dislocated finger and a tear. Estimated return is Round 19-21; remained sidelined (12.26)",
+   "dunkest_kasni": true
   },
   "3905": {
    "ime": "I. Lundberg",
@@ -467,8 +467,8 @@
    "cena": 5.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Tamir Blatt and Bruno Caboclo are ruled out for Hapoel's game against Maccabi on Tuesday, the club has confirmed. | BasketNews Out: DNP in Rounds 11-19 (calf tear). DNP in the domestic league (12.25). Scariolo confirmed his planned reintegration into the roster, but no specific return date",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Tamir Blatt and Bruno Caboclo are ruled out for Hapoel's game against Maccabi on Tuesday, the club has confirmed. | BasketNews Out: DNP in Rounds 11-19 (calf tear). DNP in the domestic league (12.25). Scariolo confirmed his planned reintegration into the roster, but no specific return date | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "11538": {
    "ime": "M. Gueye",
@@ -593,8 +593,8 @@
    "cena": 4.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Luca Vildoza (hand) and Vanja Marinkovic (knee) are ruled out for Partizan's game against Zalgiris on Tuesday, the club has confirmed. | BasketNews Out: DNP in Round 19 (knee pain). DNP in the domestic league (12.26)",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Luca Vildoza (hand) and Vanja Marinkovic (knee) are ruled out for Partizan's game against Zalgiris on Tuesday, the club has confirmed. | BasketNews Out: DNP in Round 19 (knee pain). DNP in the domestic league (12.26) | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "3835": {
    "ime": "U. Garuba",
@@ -629,8 +629,8 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 18-19 (illness, tested positive for COVID-19)",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 18-19 (illness, tested positive for COVID-19) | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "3947": {
    "ime": "B. Dunston",
