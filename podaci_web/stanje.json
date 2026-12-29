@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T01:30:57",
+ "vreme": "2026-12-29T03:21:23",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -17,7 +17,7 @@
    "cena": 14.0,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group",
+   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group | BasketNews Questionable: Has not travelled with the team for personal reasons. His flight booked for game day",
    "dunkest_kasni": true
   },
   "3793": {
@@ -278,7 +278,7 @@
    "cena": 7.9,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "Zvanično questionable: Lamar Stevens (knee) is a game-time decision",
+   "opis": "Zvanično questionable: Lamar Stevens (knee) is a game-time decision | BasketNews Game-time: DNP in the domestic league (knee problems) (12.26)",
    "dunkest_kasni": true
   },
   "3862": {
@@ -560,6 +560,15 @@
    "opis": "BasketNews Expected: Played in Round 19 after DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.27)",
    "dunkest_kasni": true
   },
+  "11509": {
+   "ime": "E. German",
+   "klub": "BAY",
+   "cena": 4.9,
+   "status": "upitan",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: New signing (12.21). Played in the domestice league (12.26-28) [podatak za 19. kolo]",
+   "dunkest_kasni": true
+  },
   "3942": {
    "ime": "M. Lo",
    "klub": "ZAL",
@@ -737,7 +746,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game.",
+   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Out: DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.25)",
    "dunkest_kasni": true
   },
   "7241": {
@@ -791,7 +800,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Uncertain: DNP in Rounds 17-19 (minor rib injury). DNP in the domestic league (12.25) | Dunkest: povređen",
+   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Out: DNP in Rounds 17-19 (minor rib injury). DNP in the domestic league (12.25) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11542": {
@@ -800,7 +809,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both ruled out for Valencia's game at Hapoel, the club has confirmed. | Dunkest: povređen",
+   "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both ruled out for Valencia's game at Hapoel, the club has confirmed. | BasketNews Out: DNP in Rounds 11-19 (coach's decision). DNP in the domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   }
  }
