@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T01:01:16",
+ "vreme": "2026-12-29T01:30:57",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -431,7 +431,7 @@
    "cena": 6.5,
    "status": "upitan",
    "sansa": 0.85,
-   "opis": "BasketNews Expected: DNP in Round 19 (undisclosed). Played in the domestic league (12.26)",
+   "opis": "BasketNews Expected: DNP in Round 19 (undisclosed). Played in the domestic league (12.26-28)",
    "dunkest_kasni": true
   },
   "11513": {
@@ -665,7 +665,7 @@
    "cena": 4.0,
    "status": "upitan",
    "sansa": 0.85,
-   "opis": "BasketNews Expected: DNP in Round 19 (illness). Played in the domestic league (12.26)",
+   "opis": "BasketNews Expected: DNP in Round 19 (illness). Played in the domestic league (12.26-28)",
    "dunkest_kasni": true
   },
   "3998": {
