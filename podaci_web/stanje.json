@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T16:01:17",
+ "vreme": "2026-12-29T16:31:01",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -35,7 +35,7 @@
    "cena": 13.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Jean Montero is out for six months after knee surgery, the club announced on October 30. | BasketNews Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April. | Dunkest: povređen",
+   "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3772": {
@@ -44,8 +44,8 @@
    "cena": 12.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Facundo Campazzo is sidelined with a fractured rib, Real Madrid announced on December 24. | BasketNews Out: Suffered a rib fracture (12.24), no timetable revealed",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Facundo Campazzo is sidelined with a fractured rib, Real Madrid announced on December 24. | BasketNews Out: Suffered a rib fracture (12.24), no timetable revealed | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "7193": {
    "ime": "V. Micic",
@@ -98,7 +98,7 @@
    "cena": 10.9,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 13-19 (suspension, coach's decision) | Dunkest: povređen",
+   "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 13-19 (suspension, coach's decision) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3930": {
@@ -108,15 +108,6 @@
    "status": "upitan",
    "sansa": 0.85,
    "opis": "BasketNews Expected: Expected to play in Round 20 despite an ankle injury in the domestic league (12.21) after DNP in Round 19.",
-   "dunkest_kasni": true
-  },
-  "4688": {
-   "ime": "L. Walker IV",
-   "klub": "BJK",
-   "cena": 10.8,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (undisclosed injury). DNP in the domestic league (12.26). He is expected to rejoin team training this week (as of 12.28)",
    "dunkest_kasni": true
   },
   "3910": {
@@ -134,7 +125,7 @@
    "cena": 10.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Didn't travel for Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Bartzokas",
+   "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Bartzokas",
    "dunkest_kasni": true
   },
   "3838": {
@@ -254,15 +245,6 @@
    "opis": "Zvanično out: Marko Guduric suffered a sprained ankle in Round 16 and will be out for at least three weeks, Milan announced on December 13. | BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27)",
    "dunkest_kasni": true
   },
-  "7212": {
-   "ime": "D. Alston Jr",
-   "klub": "VIR",
-   "cena": 8.1,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: Expected to return after DNP in Round 19 (significant right-hand contusion). DNP in the domestic league (12.26)",
-   "dunkest_kasni": true
-  },
   "7209": {
    "ime": "L. Stevens",
    "klub": "PAR",
@@ -299,15 +281,6 @@
    "opis": "Zvanično out: Mathis Dossou-Yovo is sidelined for a month with a calf injury, ASVEL announced on December 17. | BasketNews Out: Injured in Round 17 (calf injury). Out for a month (as of Dec. 17) | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "11493": {
-   "ime": "M. Sissoko",
-   "klub": "BJK",
-   "cena": 7.6,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)",
-   "dunkest_kasni": true
-  },
   "11530": {
    "ime": "M. Pereira",
    "klub": "PBB",
@@ -323,7 +296,7 @@
    "cena": 7.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Wenyen Gabriel suffered a season-ending ACL injury in Round 13. | BasketNews Out: Underwent surgery on November 25 to repair torn ACL [van do kraja sezone] | Dunkest: povređen",
+   "opis": "Zvanično out: Metecan Birsen and Wenyen Gabriel are ruled out for Besiktas’s game at Bayern on Wednesday, the club has confirmed. | BasketNews Out: Underwent surgery on November 25 to repair torn ACL [van do kraja sezone] | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3917": {
@@ -332,8 +305,8 @@
    "cena": 7.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Iffe Lundberg and Kamar Baldwin won't travel for the game and are ruled out for Maccabi's game at Hapoel on Tuesday, the club has confirmed. | BasketNews Out: Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Iffe Lundberg and Kamar Baldwin won't travel for the game and are ruled out for Maccabi's game at Hapoel on Tuesday, the club has confirmed. | BasketNews Out: Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "3860": {
    "ime": "D. Booker",
@@ -560,6 +533,15 @@
    "opis": "BasketNews Expected: Played in Round 19 after DNP in Rounds 17-18 (coach's decision). Played in the domestic league (12.27)",
    "dunkest_kasni": true
   },
+  "11509": {
+   "ime": "E. German",
+   "klub": "BAY",
+   "cena": 4.9,
+   "status": "upitan",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: New signing (12.21). Played in the domestice league (12.26-28) [podatak za 19. kolo]",
+   "dunkest_kasni": true
+  },
   "3942": {
    "ime": "M. Lo",
    "klub": "ZAL",
@@ -656,7 +638,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 18-19 (illness, tested positive for COVID-19)",
+   "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 18-19 (illness, tested positive for COVID-19)",
    "dunkest_kasni": true
   },
   "3947": {
@@ -692,7 +674,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return",
+   "opis": "Zvanično out: Metecan Birsen and Wenyen Gabriel are ruled out for Besiktas’s game at Bayern on Wednesday, the club has confirmed. | BasketNews Out: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return",
    "dunkest_kasni": true
   },
   "4019": {
