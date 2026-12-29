@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T14:01:25",
+ "vreme": "2026-12-29T15:31:06",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -24,9 +24,9 @@
    "ime": "J. Nwora",
    "klub": "CZV",
    "cena": 13.8,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Rounds 18-19 (toe injury). DNP in the domestic league (12.27)",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 18-19 (toe injury). DNP in the domestic league (12.27)",
    "dunkest_kasni": true
   },
   "4252": {
