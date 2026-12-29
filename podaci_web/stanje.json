@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-29T19:31:06",
+ "vreme": "2026-12-29T20:31:01",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -231,9 +231,9 @@
    "ime": "L. Stevens",
    "klub": "PAR",
    "cena": 7.9,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "Zvanično questionable: Lamar Stevens (knee) is a game-time decision | BasketNews Game-time: DNP in the domestic league (knee problems) (12.26)",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "Zvanično questionable: Lamar Stevens (knee) is a game-time decision | BasketNews Out: DNP in the domestic league (knee problems) (12.26)",
    "dunkest_kasni": true
   },
   "3862": {
@@ -298,15 +298,6 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan's game at Virtus on Wednesday, the club has confirmed. | BasketNews Out: Out for up to three months (11.06) | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "4670": {
-   "ime": "S. Lee",
-   "klub": "ZAL",
-   "cena": 7.4,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: DNP in Round 19 (coach's decision). Played in the domestic league (12.26)",
-   "dunkest_kasni": true
   },
   "3856": {
    "ime": "I. Cordinier",
@@ -479,6 +470,15 @@
    "opis": "BasketNews Out: Expected to miss at least two months with severe left ankle sprain as of 12.20 | Dunkest: povređen",
    "dunkest_kasni": false
   },
+  "13935": {
+   "ime": "A. Reeves",
+   "klub": "PAR",
+   "cena": 5.4,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Round 20 (coach's decision)",
+   "dunkest_kasni": true
+  },
   "4212": {
    "ime": "Y. Makoundou",
    "klub": "BAR",
@@ -531,15 +531,6 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "Zvanično out: Maodo Lo (virus) and Kaodirichi Akobundu-Ehiogu did not travel and will miss Zalgiris's game at Partizan on Tuesday | BasketNews Out: Ruled out for Round 20 (virus). Played in the domestic league (12.26)",
-   "dunkest_kasni": true
-  },
-  "8834": {
-   "ime": "C. Silva",
-   "klub": "PAR",
-   "cena": 4.7,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3922": {
@@ -756,6 +747,15 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely, as he's not included in official Euroleague roster",
+   "dunkest_kasni": true
+  },
+  "8769": {
+   "ime": "U. Danilovic",
+   "klub": "PAR",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 2-19 (coach's decision)",
    "dunkest_kasni": true
   },
   "11495": {
