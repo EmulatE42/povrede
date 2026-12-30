@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T00:01:10",
+ "vreme": "2026-12-30T08:31:02",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -496,6 +496,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely, as he continues rehab after Achilles injury. | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "11509": {
+   "ime": "E. German",
+   "klub": "BAY",
+   "cena": 4.9,
+   "status": "upitan",
+   "sansa": 0.85,
+   "opis": "BasketNews Expected: New signing (12.21). Played in the domestic league (12.26-28) [podatak za 19. kolo]",
+   "dunkest_kasni": true
   },
   "3942": {
    "ime": "M. Lo",
