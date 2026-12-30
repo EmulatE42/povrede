@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T20:31:01",
+ "vreme": "2026-12-30T21:01:11",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -26,8 +26,8 @@
    "cena": 13.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 18-19 (toe injury). DNP in the domestic league (12.27)",
-   "dunkest_kasni": true
+   "opis": "BasketNews Out: DNP in Rounds 18-19 (toe injury). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "4252": {
    "ime": "J. Montero",
