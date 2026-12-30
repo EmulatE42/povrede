@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T18:01:14",
+ "vreme": "2026-12-30T18:31:04",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -82,6 +82,15 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 19-20 (left knee bone edema in Round 18). No timetable for return. | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "4808": {
+   "ime": "B. Fernando",
+   "klub": "EFS",
+   "cena": 11.3,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Out: Undisclosed",
+   "dunkest_kasni": true
   },
   "3874": {
    "ime": "T. Dorsey",
@@ -684,6 +693,15 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely, as he's not included in official Euroleague roster",
+   "dunkest_kasni": true
+  },
+  "8770": {
+   "ime": "R. Fenemen",
+   "klub": "EFS",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "11495": {
