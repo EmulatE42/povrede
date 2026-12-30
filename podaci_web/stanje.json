@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T08:31:02",
+ "vreme": "2026-12-30T09:01:07",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -17,7 +17,7 @@
    "cena": 14.0,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group | BasketNews Ready: Included in 12-man lineup for Round 20. He arrived in Istanbul on game day, as he has not traveled with the team for personal reasons.",
+   "opis": "Zvanično questionable: Sylvain Francisco is questionable and has not travelled with the rest of the group",
    "dunkest_kasni": true
   },
   "3793": {
@@ -44,7 +44,7 @@
    "cena": 12.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Facundo Campazzo is sidelined with a fractured rib, Real Madrid announced on December 24. | BasketNews Out: Suffered a rib fracture (12.24), no timetable revealed | Dunkest: povređen",
+   "opis": "Zvanično out: Facundo Campazzo is sidelined with a fractured rib, Real Madrid announced on December 24. | BasketNews Uncertain: Suffered a rib fracture (12.24), no timetable revealed | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3787": {
@@ -53,7 +53,7 @@
    "cena": 11.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: DNP in Rounds 18-19 (lower back muscle spasm). DNP in domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 18-20 (lower back muscle spasm). DNP in domestic league (12.27) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3767": {
@@ -62,7 +62,7 @@
    "cena": 11.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Out: DNP in Round 19 (injury management). DNP in the domestc league (12.26) | Dunkest: povređen",
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Uncertain: DNP in Rounds 19-20 (injury management). DNP in the domestc league (12.26) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3785": {
@@ -80,7 +80,7 @@
    "cena": 11.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: Suffering from left knee bone edema after early exit vs. Bayern in Round 18, no clear timetable for return. DNP in domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 19-20 (left knee bone edema in Round 18). No timetable for return. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4808": {
@@ -152,7 +152,7 @@
    "cena": 9.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 18-19 (sprained right ankle). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-20 (sprained right ankle) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8762": {
@@ -162,15 +162,6 @@
    "status": "upitan",
    "sansa": 0.85,
    "opis": "BasketNews Expected: DNP in Rounds 17-19 (undisclosed). Played in the domestic league (12.26)",
-   "dunkest_kasni": true
-  },
-  "3841": {
-   "ime": "T. Satoransky",
-   "klub": "HTA",
-   "cena": 9.1,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: Parted ways with the club for family reasons",
    "dunkest_kasni": true
   },
   "11503": {
@@ -222,9 +213,9 @@
    "ime": "L. Stevens",
    "klub": "PAR",
    "cena": 7.9,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "Zvanično questionable: Lamar Stevens (knee) is a game-time decision | BasketNews Out: DNP in the domestic league (knee problems) (12.26)",
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "Zvanično questionable: Lamar Stevens (knee) is a game-time decision | BasketNews Uncertain: DNP in Round 20 (knee problems)",
    "dunkest_kasni": true
   },
   "3862": {
@@ -233,7 +224,7 @@
    "cena": 7.7,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "Zvanično questionable: Jasiel Rivero is a game-time decision | BasketNews Ready: Included in 12-man lineup for Round 20 (right leg muscle strain suffered in the domestic league (12.27)",
+   "opis": "Zvanično questionable: Jasiel Rivero is a game-time decision",
    "dunkest_kasni": true
   },
   "11494": {
@@ -323,7 +314,7 @@
    "cena": 7.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nicolo Melli is ruled out for Fenerbahce's game against Panathinaikos on Tuesday, the club has confirmed. | BasketNews Out: Ruled out for Round 20 after DNP in Rounds 13-19 due to a meniscus injury and surgery. Estimated return is Round 21 | Dunkest: povređen",
+   "opis": "Zvanično out: Nicolo Melli is ruled out for Fenerbahce's game against Panathinaikos on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 13-20 due to a meniscus injury and surgery. Estimated return is Round 21 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11534": {
@@ -332,7 +323,7 @@
    "cena": 6.9,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Ready: Included in 12-man lineup for Round 20 after DNP in Rounds 17-19 (foot). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "opis": "BasketNews Ready: Played 3 minutes in Round 20 after DNP in Rounds 17-19 (foot) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "8727": {
@@ -341,7 +332,7 @@
    "cena": 6.8,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Ready: Included in 12-man lineup for Round 20 after undergoing surgery because of a dislocated finger and a tear",
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Uncertain: Was included in 12-man lineup for Round 20, but DNP after undergoing surgery because of a dislocated finger and a tear.",
    "dunkest_kasni": true
   },
   "3905": {
@@ -366,9 +357,9 @@
    "ime": "D. Baugh",
    "klub": "KBA",
    "cena": 6.5,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 17-19 (illness). DNP in the domestice league (12.27)",
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-20 (illness)",
    "dunkest_kasni": true
   },
   "3803": {
@@ -413,7 +404,7 @@
    "cena": 5.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Tamir Blatt and Bruno Caboclo are ruled out for Hapoel's game against Maccabi on Tuesday, the club has confirmed. | BasketNews Out: Fully practiced ahead of Round 20, but ruled out for the game vs. Maccabi (hamstring injury) | Dunkest: povređen",
+   "opis": "Zvanično out: Tamir Blatt and Bruno Caboclo are ruled out for Hapoel's game against Maccabi on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Round 20 (hamstring injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4375": {
@@ -431,17 +422,8 @@
    "cena": 5.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Tamir Blatt and Bruno Caboclo are ruled out for Hapoel's game against Maccabi on Tuesday, the club has confirmed. | BasketNews Out: DNP in Rounds 11-19 (calf tear). DNP in the domestic league (12.25). Scariolo confirmed his planned reintegration into the roster, but no specific return date | Dunkest: povređen",
+   "opis": "Zvanično out: Tamir Blatt and Bruno Caboclo are ruled out for Hapoel's game against Maccabi on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 11-20 (calf tear). Scariolo confirmed his planned reintegration into the roster, but no specific return date | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "7210": {
-   "ime": "O. Moore",
-   "klub": "VBC",
-   "cena": 5.7,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Round 19 (coach's decision). Played in the domestic league (12.27)",
-   "dunkest_kasni": true
   },
   "3845": {
    "ime": "J. Lauvergne",
@@ -461,13 +443,13 @@
    "opis": "BasketNews Out: Expected to miss at least two months with severe left ankle sprain as of 12.20 | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "13935": {
-   "ime": "A. Reeves",
-   "klub": "PAR",
-   "cena": 5.4,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Round 20 (coach's decision)",
+  "3836": {
+   "ime": "K. Mitoglou",
+   "klub": "PAO",
+   "cena": 5.2,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: Was included in the 12-man lineup in Round 20 but DNP after playing 3 minutes in Round 19. DNP in Rounds 16-18 (hamstring)",
    "dunkest_kasni": true
   },
   "4212": {
@@ -515,6 +497,15 @@
    "opis": "Zvanično out: Maodo Lo (virus) and Kaodirichi Akobundu-Ehiogu did not travel and will miss Zalgiris's game at Partizan on Tuesday | BasketNews Out: Ruled out for Round 20 (virus). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
+  "8834": {
+   "ime": "C. Silva",
+   "klub": "PAR",
+   "cena": 4.7,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: Was included in the 12-man lineup for Round 20 but DNP (coach's decision) after DNP in Round 19 (undisclosed)",
+   "dunkest_kasni": true
+  },
   "3922": {
    "ime": "J. Begarin",
    "klub": "ASV",
@@ -548,7 +539,7 @@
    "cena": 4.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Luca Vildoza (hand) and Vanja Marinkovic (knee) are ruled out for Partizan's game against Zalgiris on Tuesday, the club has confirmed. | BasketNews Out: DNP in Round 19 (knee pain). DNP in the domestic league (12.26) | Dunkest: povređen",
+   "opis": "Zvanično out: Luca Vildoza (hand) and Vanja Marinkovic (knee) are ruled out for Partizan's game against Zalgiris on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 19-20 (knee pain) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3835": {
@@ -564,9 +555,9 @@
    "ime": "S. Sanli",
    "klub": "FBT",
    "cena": 4.2,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Out: DNP in Round 19 (injury management). DNP in the domestic league (12.26)",
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "Zvanično questionable: Shane Larkin, Sertac Sanli and Braxton Key are game-time decisions | BasketNews Uncertain: DNP in Rounds 19-20 (injury management). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "11523": {
@@ -629,16 +620,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Out: Ruled out for Round 20 (groind) after DNP in Rounds 13-19 (coach's decision)",
-   "dunkest_kasni": true
-  },
-  "4061": {
-   "ime": "E. Mantzoukas",
-   "klub": "PAO",
-   "cena": 4.0,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: Ruled out for Round 20 after DNP in Rounds 9-19 (coach's decision)",
+   "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 13-20 (groin, coach's decision)",
    "dunkest_kasni": true
   },
   "4174": {
@@ -683,7 +665,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Out: Ruled out for Round 20 after DNP in Rounds 17-19 (coach's decision)",
+   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game.",
    "dunkest_kasni": true
   },
   "7246": {
@@ -713,24 +695,6 @@
    "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)",
    "dunkest_kasni": true
   },
-  "8623": {
-   "ime": "K. Kondic",
-   "klub": "DUB",
-   "cena": 4.0,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Round 19 (coach's decision). Played in the domestic league (12.25)",
-   "dunkest_kasni": true
-  },
-  "8677": {
-   "ime": "P. Souza",
-   "klub": "KBA",
-   "cena": 4.0,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.27)",
-   "dunkest_kasni": true
-  },
   "8681": {
    "ime": "A. Nedeljkovic",
    "klub": "CZV",
@@ -738,15 +702,6 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "BasketNews Out: Out indefinitely, as he's not included in official Euroleague roster",
-   "dunkest_kasni": true
-  },
-  "8769": {
-   "ime": "U. Danilovic",
-   "klub": "PAR",
-   "cena": 4.0,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 2-19 (coach's decision)",
    "dunkest_kasni": true
   },
   "11495": {
@@ -764,7 +719,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Out: Ruled out for Round 20 after DNP in Rounds 17-19 (minor rib injury) | Dunkest: povređen",
+   "opis": "Zvanično out: Dubai has confirmed that Davion Mintz and Klemen Prepelic will miss the game. | BasketNews Uncertain: DNP in Rounds 17-20 (minor rib injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11542": {
@@ -773,17 +728,8 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both ruled out for Valencia's game at Hapoel, the club has confirmed. | BasketNews Out: DNP in Rounds 11-19 (coach's decision). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both ruled out for Valencia's game at Hapoel, the club has confirmed. | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "12469": {
-   "ime": "T. Alves de Souza",
-   "klub": "KBA",
-   "cena": 4.0,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 18-19 (coach's decision). DNP in the domestic league (12.27)",
-   "dunkest_kasni": true
   },
   "12470": {
    "ime": "G. Bourneles",
@@ -792,15 +738,6 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)",
-   "dunkest_kasni": true
-  },
-  "12471": {
-   "ime": "I. Varvaritis",
-   "klub": "PAO",
-   "cena": 4.0,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.27)",
    "dunkest_kasni": true
   }
  }
