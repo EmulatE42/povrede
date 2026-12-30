@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T20:01:15",
+ "vreme": "2026-12-30T20:31:01",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -125,8 +125,8 @@
    "cena": 10.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan's game at Virtus on Wednesday, the club has confirmed. | BasketNews Out: Ruled out for Round 20 after being carried off the court in Round 19 after scary fall",
-   "dunkest_kasni": true
+   "opis": "Zvanično out: Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan's game at Virtus on Wednesday, the club has confirmed. | BasketNews Out: Ruled out for Round 20 after being carried off the court in Round 19 after scary fall | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "4882": {
    "ime": "D. Theis",
@@ -154,15 +154,6 @@
    "sansa": 0.0,
    "opis": "BasketNews Uncertain: DNP in Rounds 18-20 (sprained right ankle) | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "8762": {
-   "ime": "J. Rhoden",
-   "klub": "PBB",
-   "cena": 9.2,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: DNP in Rounds 17-19 (undisclosed). Played in the domestic league (12.26)",
-   "dunkest_kasni": true
   },
   "11503": {
    "ime": "M. Beauchamp",
@@ -233,7 +224,7 @@
    "cena": 7.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28)",
+   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28), expected to be loaned to ASVEL",
    "dunkest_kasni": true
   },
   "11518": {
@@ -261,15 +252,6 @@
    "status": "upitan",
    "sansa": 0.5,
    "opis": "BasketNews Out: DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)",
-   "dunkest_kasni": true
-  },
-  "11530": {
-   "ime": "M. Pereira",
-   "klub": "PBB",
-   "cena": 7.6,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: DNP in Rounds 15-19 (undisclosed). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "3776": {
@@ -467,8 +449,8 @@
    "cena": 5.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered an injury in the domestic league on Monday",
-   "dunkest_kasni": true
+   "opis": "BasketNews Out: Suffered an injury in the domestic league on Monday | Dunkest: povređen",
+   "dunkest_kasni": false
   },
   "3952": {
    "ime": "M. Jaiteh",
