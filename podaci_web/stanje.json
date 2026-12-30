@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T09:01:07",
+ "vreme": "2026-12-30T11:01:09",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -577,15 +577,6 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 18-19 (illness, tested positive for COVID-19) | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "3947": {
-   "ime": "B. Dunston",
-   "klub": "OLY",
-   "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Uncertain: Missed domestic game (12.27)",
-   "dunkest_kasni": true
   },
   "3972": {
    "ime": "J. Hollatz",
