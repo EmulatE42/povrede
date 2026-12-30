@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T11:31:04",
+ "vreme": "2026-12-30T18:01:14",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -236,6 +236,15 @@
    "opis": "Zvanično out: Mathis Dossou-Yovo is sidelined for a month with a calf injury, ASVEL announced on December 17. | BasketNews Out: Injured in Round 17 (calf injury). Out for a month (as of Dec. 17) | Dunkest: povređen",
    "dunkest_kasni": false
   },
+  "13960": {
+   "ime": "K. Hayes",
+   "klub": "BAR",
+   "cena": 7.7,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Coach's decision",
+   "dunkest_kasni": true
+  },
   "11530": {
    "ime": "M. Pereira",
    "klub": "PBB",
@@ -280,15 +289,6 @@
    "sansa": 0.0,
    "opis": "BasketNews Out: Out with muscle fiber tear in left calf | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "11502": {
-   "ime": "O. Nkamhoua",
-   "klub": "BAR",
-   "cena": 7.2,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: DNP in Round 19 (physical discomfort). Played in the domestic league (12.27)",
-   "dunkest_kasni": true
   },
   "3801": {
    "ime": "N. Melli",
@@ -560,6 +560,15 @@
    "opis": "Zvanično out: Kostas Papanikolaou, Jordan Loyd, Tyler Dorsey and Jean Montero have not travelled to France and will miss Olympiacos’s game at ASVEL on Wednesday, the club has confirmed. | BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 18-19 (illness, tested positive for COVID-19) | Dunkest: povređen",
    "dunkest_kasni": false
   },
+  "3896": {
+   "ime": "J. Nunez",
+   "klub": "BAR",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.27)",
+   "dunkest_kasni": true
+  },
   "3972": {
    "ime": "J. Hollatz",
    "klub": "BAY",
@@ -711,6 +720,15 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision)",
+   "dunkest_kasni": true
+  },
+  "12517": {
+   "ime": "A. Kone",
+   "klub": "BAR",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 18-19 (coach's decision). DNP in the domestic league (12.27)",
    "dunkest_kasni": true
   }
  }
