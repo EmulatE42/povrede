@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T18:31:04",
+ "vreme": "2026-12-30T19:01:14",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -576,6 +576,15 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "BasketNews Out: DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.27)",
+   "dunkest_kasni": true
+  },
+  "3947": {
+   "ime": "B. Dunston",
+   "klub": "OLY",
+   "cena": 4.0,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Out: Not registered for Round 20 (coach's decision), missed domestic game (12.27)",
    "dunkest_kasni": true
   },
   "3972": {
