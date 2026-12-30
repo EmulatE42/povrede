@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T19:01:14",
+ "vreme": "2026-12-30T19:31:03",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -254,6 +254,15 @@
    "opis": "BasketNews Out: Coach's decision",
    "dunkest_kasni": true
   },
+  "11493": {
+   "ime": "M. Sissoko",
+   "klub": "BJK",
+   "cena": 7.6,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Out: DNP in Round 19 (undisclosed). DNP in the domestic league (12.26)",
+   "dunkest_kasni": true
+  },
   "11530": {
    "ime": "M. Pereira",
    "klub": "PBB",
@@ -339,9 +348,9 @@
    "ime": "J. Voigtmann",
    "klub": "BAY",
    "cena": 6.5,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: DNP in Round 19 (undisclosed). Played in the domestic league (12.26-28)",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Round 19 (undisclosed). Played in the domestic league (12.26-28)",
    "dunkest_kasni": true
   },
   "11513": {
@@ -470,15 +479,6 @@
    "opis": "BasketNews Out: Out indefinitely, as he continues rehab after Achilles injury. | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "11509": {
-   "ime": "E. German",
-   "klub": "BAY",
-   "cena": 4.9,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: New signing (12.21). Played in the domestic league (12.26-28) [podatak za 19. kolo]",
-   "dunkest_kasni": true
-  },
   "3942": {
    "ime": "M. Lo",
    "klub": "ZAL",
@@ -587,15 +587,6 @@
    "opis": "BasketNews Out: Not registered for Round 20 (coach's decision), missed domestic game (12.27)",
    "dunkest_kasni": true
   },
-  "3972": {
-   "ime": "J. Hollatz",
-   "klub": "BAY",
-   "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.85,
-   "opis": "BasketNews Expected: DNP in Round 19 (illness). Played in the domestic league (12.26-28)",
-   "dunkest_kasni": true
-  },
   "3998": {
    "ime": "D. Giedraitis",
    "klub": "ZAL",
@@ -621,6 +612,15 @@
    "status": "ne igra",
    "sansa": 0.0,
    "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 13-20 (groin, coach's decision)",
+   "dunkest_kasni": true
+  },
+  "4088": {
+   "ime": "B. Ugurlu",
+   "klub": "BJK",
+   "cena": 4.0,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Out: DNP in Rounds 11-19 (coach's decision). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "4174": {
@@ -713,6 +713,15 @@
    "opis": "BasketNews Out: DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
+  "9062": {
+   "ime": "K. Fischer",
+   "klub": "BAY",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 2-19 (coach's decision)",
+   "dunkest_kasni": true
+  },
   "11495": {
    "ime": "N. Djurisic",
    "klub": "CZV",
@@ -739,6 +748,15 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Nate Reuvers and Lucas Mari are both ruled out for Valencia's game at Hapoel, the club has confirmed. | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "12466": {
+   "ime": "Y. Aksu",
+   "klub": "BJK",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 1-19 (coach's decision)",
+   "dunkest_kasni": true
   },
   "12470": {
    "ime": "G. Bourneles",
