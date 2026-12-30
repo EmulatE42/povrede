@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-30T19:31:03",
+ "vreme": "2026-12-30T20:01:15",
  "kolo": 20,
  "igraci": {
   "3765": {
@@ -465,9 +465,9 @@
    "ime": "B. Massa",
    "klub": "ASV",
    "cena": 5.0,
-   "status": "upitan",
-   "sansa": 0.25,
-   "opis": "BasketNews Doubtful: Suffered an injury in the domestic league on Monday",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Suffered an injury in the domestic league on Monday",
    "dunkest_kasni": true
   },
   "3952": {
@@ -503,7 +503,7 @@
    "cena": 4.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.28) | Dunkest: povređen",
+   "opis": "BasketNews Out: DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.28) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11525": {
@@ -604,6 +604,15 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Metecan Birsen and Wenyen Gabriel are ruled out for Besiktas’s game at Bayern on Wednesday, the club has confirmed. | BasketNews Out: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "4016": {
+   "ime": "N. Akele",
+   "klub": "MIL",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 12-19 (coach's decision). Played in the domestic league (12.27)",
+   "dunkest_kasni": true
   },
   "4019": {
    "ime": "P. Kalaitzakis",
@@ -707,6 +716,24 @@
   "8770": {
    "ime": "R. Fenemen",
    "klub": "EFS",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26)",
+   "dunkest_kasni": true
+  },
+  "8830": {
+   "ime": "F. Ferrari",
+   "klub": "VIR",
+   "cena": 4.0,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: DNP in Rounds 13-19 (coach's decision). Played in the domestic league (12.26)",
+   "dunkest_kasni": true
+  },
+  "9061": {
+   "ime": "M. Baiocchi",
+   "klub": "VIR",
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
