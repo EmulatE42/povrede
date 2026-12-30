@@ -1,14 +1,14 @@
 {
- "vreme": "2026-12-30T11:01:09",
+ "vreme": "2026-12-30T11:31:04",
  "kolo": 20,
  "igraci": {
   "3765": {
    "ime": "M. James",
    "klub": "EFS",
    "cena": 14.1,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "Zvanično out: Ercan Osmani and Mike James are ruled out for Efes's game against Barcelona on Wednesday, the club has confirmed. | BasketNews Out: Suffered an Achilles tendon injury in Round 3, underwent surgery [van do kraja sezone] | Dunkest: povređen",
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Out: Suffered an Achilles tendon injury in Round 3, underwent surgery [van do kraja sezone] | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3887": {
@@ -83,15 +83,6 @@
    "opis": "Zvanično out: Nigel Hayes-Davis, Guerschon Yabusele, Panagiotis Kalaitzakis and Lefteris Mantzoukas are ruled out for Panathinaikos's game at Fenerbahce on Tuesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 19-20 (left knee bone edema in Round 18). No timetable for return. | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "4808": {
-   "ime": "B. Fernando",
-   "klub": "EFS",
-   "cena": 11.3,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "Zvanično questionable: Bruno Fernando and Collin Malcolm are game-time decisions",
-   "dunkest_kasni": true
-  },
   "3874": {
    "ime": "T. Dorsey",
    "klub": "OLY",
@@ -114,9 +105,9 @@
    "ime": "C. Malcolm",
    "klub": "EFS",
    "cena": 10.6,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "Zvanično questionable: Bruno Fernando and Collin Malcolm are game-time decisions | BasketNews Out: Tore right hamstring in Round 16. Set to miss 4-6 weeks (12.11) | Dunkest: povređen",
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3881": {
@@ -125,7 +116,7 @@
    "cena": 10.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan's game at Virtus on Wednesday, the club has confirmed. | BasketNews Doubtful: Carried off the court in Round 19 after scary fall. Missed domestic game vs. Maxima Roma (12.27)",
+   "opis": "Zvanično out: Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan's game at Virtus on Wednesday, the club has confirmed. | BasketNews Out: Ruled out for Round 20 after being carried off the court in Round 19 after scary fall",
    "dunkest_kasni": true
   },
   "4882": {
@@ -206,7 +197,7 @@
    "cena": 8.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "Zvanično out: Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan's game at Virtus on Wednesday, the club has confirmed. | BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks). DNP in the domestic league (12.27) | Dunkest: povređen",
+   "opis": "Zvanično out: Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan's game at Virtus on Wednesday, the club has confirmed. | BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7209": {
@@ -280,15 +271,6 @@
    "sansa": 0.0,
    "opis": "Zvanično out: Leandro Bolmaro, Marko Guduric and Devin Booker are ruled out for Milan's game at Virtus on Wednesday, the club has confirmed. | BasketNews Out: Out for up to three months (11.06) | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "3856": {
-   "ime": "I. Cordinier",
-   "klub": "EFS",
-   "cena": 7.2,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "Zvanično out: Isaia Cordinier has been out since undergoing surgery in May. | BasketNews Game-time: Expected to make comeback in Round 20, per Turkish media, after being out indefinitely (rehab after surgery)",
-   "dunkest_kasni": true
   },
   "4192": {
    "ime": "M. Santos",
@@ -393,9 +375,9 @@
    "ime": "E. Osmani",
    "klub": "EFS",
    "cena": 5.9,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "Zvanično out: Ercan Osmani and Mike James are ruled out for Efes's game against Barcelona on Wednesday, the club has confirmed. | BasketNews Uncertain: DNP in Rounds 15-19 (undisclosed). DNP in the domestic league (12.26)",
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Out: Ruled out for Round 20 after DNP in Rounds 15-19 (undisclosed)",
    "dunkest_kasni": true
   },
   "3960": {
