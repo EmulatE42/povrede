@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-31T07:31:06",
+ "vreme": "2026-12-31T09:01:27",
  "kolo": 21,
  "igraci": {
   "3765": {
@@ -17,7 +17,7 @@
    "cena": 13.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 18-19 (toe injury). DNP in the domestic league (12.27) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-20 (toe injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4252": {
@@ -26,7 +26,7 @@
    "cena": 13.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April. [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Underwent a left knee meniscus injury, expected to be sidelined until the end of April. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3772": {
@@ -53,7 +53,7 @@
    "cena": 11.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered a partial avulsion of the patellar tendon in his right knee (out 3 to 4 months, 11.22) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3767": {
@@ -80,7 +80,7 @@
    "cena": 11.2,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Out: Undisclosed [podatak za 20. kolo]",
+   "opis": "BasketNews Uncertain: DNP in Round 20 (undisclosed)",
    "dunkest_kasni": true
   },
   "3874": {
@@ -89,25 +89,25 @@
    "cena": 10.8,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 13-19 (suspension, coach's decision) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Doubtful: DNP in Rounds 13-20 (suspension, coach's decision) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3792": {
    "ime": "J. Loyd",
    "klub": "OLY",
    "cena": 10.6,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: Didn't travel for Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Bartzokas [podatak za 20. kolo] | Dunkest: povređen",
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Expected: DNP in Round 20 as he integrates into the team (new signing). Expected to be available for Round 21, per Bartzokas | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3838": {
    "ime": "C. Malcolm",
    "klub": "EFS",
    "cena": 10.5,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Ready: Included in 12-man lineup for Round 20 after hamstring injury in Round 16 [podatak za 20. kolo] | Dunkest: povređen",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Uncertain: Was included in 12-man lineup for Round 20 but DNP (hamstring injury in Round 16) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3881": {
@@ -116,7 +116,7 @@
    "cena": 9.9,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Ruled out for Round 20 after being carried off the court in Round 19 after scary fall [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Round 20 after being carried off the court in Round 19 after scary fall | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4882": {
@@ -152,7 +152,7 @@
    "cena": 8.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely after thumb surgery (12.03) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely after thumb surgery (12.03) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7237": {
@@ -170,7 +170,7 @@
    "cena": 8.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out since Round 14 (fractured right little finger). Expected to return in late January [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Out since Round 14 (fractured right little finger). Expected to return in late January | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3875": {
@@ -179,7 +179,7 @@
    "cena": 8.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Suffered left ankle sprain in Round 16 (will be re-evaluated in three weeks) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7209": {
@@ -195,9 +195,9 @@
    "ime": "P. Baldwin Jr",
    "klub": "CZV",
    "cena": 7.6,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28), expected to be loaned to ASVEL [podatak za 20. kolo]",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28), expected to be loaned to ASVEL",
    "dunkest_kasni": true
   },
   "11518": {
@@ -206,17 +206,8 @@
    "cena": 7.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Injured in Round 17 (calf injury). Out for a month (as of Dec. 17) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Injured in Round 17 (calf injury). Out for a month (as of Dec. 17) | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "13960": {
-   "ime": "K. Hayes",
-   "klub": "BAR",
-   "cena": 7.6,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: Coach's decision [podatak za 20. kolo]",
-   "dunkest_kasni": true
   },
   "11493": {
    "ime": "M. Sissoko",
@@ -224,7 +215,7 @@
    "cena": 7.5,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Round 19 (undisclosed). DNP in the domestic league (12.26) [podatak za 20. kolo]",
+   "opis": "BasketNews Uncertain: DNP in Round 19 (undisclosed)",
    "dunkest_kasni": true
   },
   "3776": {
@@ -251,7 +242,7 @@
    "cena": 7.3,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out for up to three months (11.06) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Out for up to three months (11.06) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4192": {
@@ -299,15 +290,6 @@
    "opis": "BasketNews Ready: Played 3 minutes in Round 20 after DNP in Rounds 17-19 (foot) | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "3883": {
-   "ime": "J. Voigtmann",
-   "klub": "BAY",
-   "cena": 6.4,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Round 19 (undisclosed). Played in the domestic league (12.26-28) [podatak za 20. kolo]",
-   "dunkest_kasni": true
-  },
   "11513": {
    "ime": "D. Baugh",
    "klub": "KBA",
@@ -341,7 +323,7 @@
    "cena": 6.1,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a right leg soleus injury (12.13), out for three weeks [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Suffered a right leg soleus injury (12.13), out for three weeks | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7422": {
@@ -350,7 +332,7 @@
    "cena": 5.8,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Out: Ruled out for Round 20 after DNP in Rounds 15-19 (undisclosed) [podatak za 20. kolo]",
+   "opis": "BasketNews Uncertain: DNP in Rounds 15-20 (undisclosed)",
    "dunkest_kasni": true
   },
   "3960": {
@@ -395,7 +377,7 @@
    "cena": 5.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Expected to miss at least two months with severe left ankle sprain as of 12.20 [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Expected to miss at least two months with severe left ankle sprain as of 12.20 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3836": {
@@ -413,7 +395,7 @@
    "cena": 5.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely, since he stepped away from team practices to improve fitness (left knee injury) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely, since he stepped away from team practices to improve fitness (left knee injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7232": {
@@ -422,7 +404,7 @@
    "cena": 4.9,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered an injury in the domestic league on Monday [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Round 20 after suffering an injury in the domestic league | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3952": {
@@ -458,7 +440,7 @@
    "cena": 4.5,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 17-19 (hamstring muscle injury). DNP in the domestic league (12.28) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 17-20 (hamstring muscle injury) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11525": {
@@ -466,8 +448,8 @@
    "klub": "OLY",
    "cena": 4.5,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision) [podatak za 20. kolo]",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: DNP in Rounds 1-20 (coach's decision)",
    "dunkest_kasni": true
   },
   "7328": {
@@ -521,26 +503,8 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 18-19 (illness, tested positive for COVID-19) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 18-20 (illness, tested positive for COVID-19) | Dunkest: povređen",
    "dunkest_kasni": false
-  },
-  "3896": {
-   "ime": "J. Nunez",
-   "klub": "BAR",
-   "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 17-19 (coach's decision). DNP in the domestic league (12.27) [podatak za 20. kolo]",
-   "dunkest_kasni": true
-  },
-  "3947": {
-   "ime": "B. Dunston",
-   "klub": "OLY",
-   "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: Not registered for Round 20 (coach's decision), missed domestic game (12.27) [podatak za 20. kolo]",
-   "dunkest_kasni": true
   },
   "3998": {
    "ime": "D. Giedraitis",
@@ -557,16 +521,16 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: DNP in Rounds 16-19 (injury after scary fall). Returned in the domestic league (12.26) but suffered an ankle ligament injury in the first quarter and did not return [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely with ankle ligament injury after DNP in Rounds 16-20 (12.28) | Dunkest: povređen",
    "dunkest_kasni": false
   },
-  "4016": {
-   "ime": "N. Akele",
+  "4013": {
+   "ime": "D. Flaccadori",
    "klub": "MIL",
    "cena": 4.0,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 12-19 (coach's decision). Played in the domestic league (12.27) [podatak za 20. kolo]",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: DNP in Rounds 2-20 (coach's decision)",
    "dunkest_kasni": true
   },
   "4019": {
@@ -576,15 +540,6 @@
    "status": "upitan",
    "sansa": 0.5,
    "opis": "BasketNews Uncertain: DNP in Rounds 13-20 (groin, coach's decision)",
-   "dunkest_kasni": true
-  },
-  "4088": {
-   "ime": "B. Ugurlu",
-   "klub": "BJK",
-   "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 11-19 (coach's decision). Played in the domestic league (12.26) [podatak za 20. kolo]",
    "dunkest_kasni": true
   },
   "4174": {
@@ -620,7 +575,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Out for eight weeks and at least until Round 21 (bone bruise, 11.09) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7246": {
@@ -629,7 +584,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely after undergoing ankle surgery on Nov. 10 [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely after undergoing ankle surgery on Nov. 10 | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7250": {
@@ -646,17 +601,17 @@
    "klub": "OLY",
    "cena": 4.0,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision) [podatak za 20. kolo]",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: DNP in Rounds 1-20 (coach's decision)",
    "dunkest_kasni": true
   },
   "8681": {
    "ime": "A. Nedeljkovic",
    "klub": "CZV",
    "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: Out indefinitely, as he's not included in official Euroleague roster [podatak za 20. kolo]",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Out indefinitely, as he's not included in official Euroleague roster",
    "dunkest_kasni": true
   },
   "8770": {
@@ -664,17 +619,8 @@
    "klub": "EFS",
    "cena": 4.0,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26) [podatak za 20. kolo]",
-   "dunkest_kasni": true
-  },
-  "8830": {
-   "ime": "F. Ferrari",
-   "klub": "VIR",
-   "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 13-19 (coach's decision). Played in the domestic league (12.26) [podatak za 20. kolo]",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: DNP in Rounds 1-20 (coach's decision). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "9061": {
@@ -682,8 +628,8 @@
    "klub": "VIR",
    "cena": 4.0,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 1-19 (coach's decision). DNP in the domestic league (12.26) [podatak za 20. kolo]",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: DNP in Rounds 1-20 (coach's decision). DNP in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "9062": {
@@ -691,8 +637,8 @@
    "klub": "BAY",
    "cena": 4.0,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 2-19 (coach's decision) [podatak za 20. kolo]",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: DNP in Rounds 2-20 (coach's decision)",
    "dunkest_kasni": true
   },
   "11495": {
@@ -701,7 +647,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2. [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: Out for around a month after suffering a quadriceps muscle injury in a national team game on December 2. | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11498": {
@@ -727,8 +673,8 @@
    "klub": "BJK",
    "cena": 4.0,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 1-19 (coach's decision) [podatak za 20. kolo]",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: DNP in Rounds 1-20 (coach's decision)",
    "dunkest_kasni": true
   },
   "12470": {
@@ -736,17 +682,8 @@
    "klub": "OLY",
    "cena": 4.0,
    "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: Didn't travel for Round 20 after DNP in Rounds 1-19 (coach's decision) [podatak za 20. kolo]",
-   "dunkest_kasni": true
-  },
-  "12517": {
-   "ime": "A. Kone",
-   "klub": "BAR",
-   "cena": 4.0,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 18-19 (coach's decision). DNP in the domestic league (12.27) [podatak za 20. kolo]",
+   "sansa": 0.25,
+   "opis": "BasketNews Doubtful: DNP in Rounds 1-20 (coach's decision)",
    "dunkest_kasni": true
   }
  }
