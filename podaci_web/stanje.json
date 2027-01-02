@@ -1,5 +1,5 @@
 {
- "vreme": "2027-01-02T14:31:12",
+ "vreme": "2027-01-02T16:01:04",
  "kolo": 21,
  "igraci": {
   "3795": {
@@ -146,6 +146,15 @@
    "opis": "BasketNews Out: Velimir Perasovic confirmed on 12.21 that he will miss at least one month with his hamstring injury | Dunkest: povređen",
    "dunkest_kasni": false
   },
+  "4340": {
+   "ime": "K. Allman",
+   "klub": "PAR",
+   "cena": 9.4,
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Out for at least a week (Hamstring).",
+   "dunkest_kasni": true
+  },
   "3864": {
    "ime": "T. Luwawu-Cabarrot",
    "klub": "RMB",
@@ -197,7 +206,7 @@
    "cena": 7.8,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Uncertain: DNP in Round 20 (knee problems)",
+   "opis": "BasketNews Uncertain: DNP in Round 20 (knee problems). DNP in domestic league (01.03).",
    "dunkest_kasni": true
   },
   "11494": {
@@ -467,7 +476,7 @@
    "cena": 4.2,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Uncertain: DNP in Rounds 19-20 (knee pain) | Dunkest: povređen",
+   "opis": "BasketNews Uncertain: DNP in Rounds 19-20 (knee pain). DNP in domestic league (01.03) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3835": {
@@ -505,6 +514,15 @@
    "sansa": 0.0,
    "opis": "BasketNews Uncertain: DNP in Rounds 18-20 (illness, tested positive for COVID-19) | Dunkest: povređen",
    "dunkest_kasni": false
+  },
+  "3976": {
+   "ime": "A. Lakic",
+   "klub": "PAR",
+   "cena": 4.0,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: DNP in domestic league (01.03)",
+   "dunkest_kasni": true
   },
   "3998": {
    "ime": "D. Giedraitis",
