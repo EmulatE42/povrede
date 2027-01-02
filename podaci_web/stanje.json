@@ -1,5 +1,5 @@
 {
- "vreme": "2027-01-02T09:30:56",
+ "vreme": "2027-01-02T14:01:07",
  "kolo": 21,
  "igraci": {
   "3765": {
@@ -450,15 +450,6 @@
    "status": "upitan",
    "sansa": 0.25,
    "opis": "BasketNews Doubtful: DNP in Rounds 1-20 (coach's decision)",
-   "dunkest_kasni": true
-  },
-  "7328": {
-   "ime": "K. Akobundu-Ehiogu",
-   "klub": "ZAL",
-   "cena": 4.4,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: Deregistered from EuroLeague roster (01.01), loaned to Joventut",
    "dunkest_kasni": true
   },
   "3971": {
