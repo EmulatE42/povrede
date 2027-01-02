@@ -1,7 +1,16 @@
 {
- "vreme": "2027-01-02T14:01:07",
+ "vreme": "2027-01-02T14:31:12",
  "kolo": 21,
  "igraci": {
+  "3795": {
+   "ime": "T. Shorts",
+   "klub": "VBC",
+   "cena": 17.0,
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: DNP in domestic league (sprained left ankle)",
+   "dunkest_kasni": true
+  },
   "3765": {
    "ime": "M. James",
    "klub": "EFS",
