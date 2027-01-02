@@ -1,5 +1,5 @@
 {
- "vreme": "2026-12-31T09:01:27",
+ "vreme": "2027-01-02T04:30:56",
  "kolo": 21,
  "igraci": {
   "3765": {
@@ -125,7 +125,7 @@
    "cena": 9.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "7346": {
@@ -195,9 +195,9 @@
    "ime": "P. Baldwin Jr",
    "klub": "CZV",
    "cena": 7.6,
-   "status": "ne igra",
-   "sansa": 0.0,
-   "opis": "BasketNews Out: Deregistered from EuroLeague roster (12.28), expected to be loaned to ASVEL",
+   "status": "upitan",
+   "sansa": 0.5,
+   "opis": "BasketNews Uncertain: New signing from Crvena Zvezda (12.29)",
    "dunkest_kasni": true
   },
   "11518": {
@@ -233,7 +233,7 @@
    "cena": 7.4,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Suffered a partial tear of a right ankle tendon (12.27), out for 6-8 weeks | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3860": {
@@ -278,7 +278,7 @@
    "cena": 6.6,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Will undergo surgery and not expected to return before February (quadriceps tendon partial tear) [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Will undergo surgery and not expected to return before February (quadriceps tendon partial tear) | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "11534": {
@@ -350,7 +350,7 @@
    "cena": 5.7,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Out indefinitely with foot injury [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Out indefinitely with foot injury | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "3818": {
@@ -422,7 +422,7 @@
    "cena": 4.6,
    "status": "upitan",
    "sansa": 0.5,
-   "opis": "BasketNews Out: Ruled out for Round 20 (virus). Played in the domestic league (12.26) [podatak za 20. kolo]",
+   "opis": "BasketNews Uncertain: Ruled out for Round 20 (virus). Played in the domestic league (12.26)",
    "dunkest_kasni": true
   },
   "8834": {
@@ -456,9 +456,9 @@
    "ime": "K. Akobundu-Ehiogu",
    "klub": "ZAL",
    "cena": 4.4,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: DNP in Rounds 15-19 (coach's decision). DNP in domestic action (12.26). Does not travel with the team to Belgrade [podatak za 20. kolo]",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Deregistered from EuroLeague roster (01.01)",
    "dunkest_kasni": true
   },
   "3971": {
@@ -492,9 +492,9 @@
    "ime": "S. Hunter",
    "klub": "MTA",
    "cena": 4.1,
-   "status": "upitan",
-   "sansa": 0.5,
-   "opis": "BasketNews Out: Out indefinitely, as he's not included in official Euroleague roster [podatak za 20. kolo]",
+   "status": "ne igra",
+   "sansa": 0.0,
+   "opis": "BasketNews Out: Out indefinitely, as he's not included in official Euroleague roster",
    "dunkest_kasni": true
   },
   "3867": {
@@ -512,7 +512,7 @@
    "cena": 4.0,
    "status": "ne igra",
    "sansa": 0.0,
-   "opis": "BasketNews Out: Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months [podatak za 20. kolo] | Dunkest: povređen",
+   "opis": "BasketNews Out: Underwent knee surgery after an injury playing for national team (12.04). Will miss about five months | Dunkest: povređen",
    "dunkest_kasni": false
   },
   "4008": {
